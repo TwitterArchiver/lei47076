@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120856308425646324",
+    "created_at": "2026-11-12T13:40:34.000Z",
+    "display_text_range": [
+      12,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T14:40:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120874395019182206"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2089346267730280448",
+          "start": 0,
+          "username": "lionyx0mgw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120874395019182206",
+    "in_reply_to_user_id": "2020175811878481922",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120874331844559345",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lionyx0mgw 只是推特啦\n如果是QQ，老婆当然是第一个！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120856308425646324",
+        "created_at": "2026-11-12T13:40:34.000Z",
+        "display_text_range": [
+          12,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120874395019182206"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089346267730280448",
+              "start": 0,
+              "username": "lionyx0mgw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120874395019182206",
+        "in_reply_to_user_id": "2020175811878481922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120874331844559345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lionyx0mgw 只是推特啦\n如果是QQ，老婆当然是第一个！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120856308425646324",
+        "created_at": "2026-11-12T13:40:19.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120874331844559345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089346267730280448",
+              "start": 0,
+              "username": "lionyx0mgw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120874331844559345",
+        "in_reply_to_user_id": "2089346267730280448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120872332151701829",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lionyx0mgw 咪…\n（抱紧）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/喝茶/吃糕点/看小说\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n❤️：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2120874395019182206",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 44,
+          "like_count": 6968,
+          "listed_count": 0,
+          "media_count": 176,
+          "tweet_count": 5466
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T13:40:51.000Z",
+        "description": "无证含🍬｜上海｜23/3/12🍬｜随后在23/4/3炸柜｜26/10/13重新开始｜老号没了建的新号一般梦到什么发什么｜可以互fo捏\n宝宝：@lei47076\n姐姐：@yinheADdjdr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 70,
+                "username": "lei47076"
+              },
+              {
+                "end": 95,
+                "start": 83,
+                "username": "yinheADdjdr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Nyx_Lio",
+                "end": 23,
+                "expanded_url": "https://t.me/Nyx_Lio",
+                "start": 0,
+                "url": "https://t.co/eDR5EVDyW2"
+              }
+            ]
+          }
+        },
+        "id": "2089346267730280448",
+        "is_identity_verified": false,
+        "location": "Naxos, Greece",
+        "most_recent_tweet_id": "2120874401482903590",
+        "name": "Nyx Lio",
+        "pinned_tweet_id": "2104627453612441868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089346267730280448/1791556678",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108203055493922816/kn4vAP7t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 270,
+          "following_count": 646,
+          "like_count": 686,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 186
+        },
+        "url": "https://t.co/eDR5EVDyW2",
+        "username": "lionyx0mgw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2109463834926964943",
+    "created_at": "2026-10-12T08:17:06.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:17:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109558969022963841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1133938939184726016",
+          "start": 0,
+          "username": "jxmo1141"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109558969022963841",
+    "in_reply_to_user_id": "1133938939184726016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109463834926964943",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jxmo1141 （抱紧）（拍拍）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 180,
+        "media_key": "3_2109463824772497408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZSLBYaAAAC8w9.jpg",
+        "width": 1103
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2109463834926964943",
+        "created_at": "2026-10-12T08:17:06.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109558969022963841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1133938939184726016",
+              "start": 0,
+              "username": "jxmo1141"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109558969022963841",
+        "in_reply_to_user_id": "1133938939184726016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109463834926964943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jxmo1141 （抱紧）（拍拍）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109463824772497408"
+          ]
+        },
+        "author_id": "1133938939184726016",
+        "conversation_id": "2109463834926964943",
+        "created_at": "2026-10-12T01:59:04.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:52:10.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109462098078208232",
+          "2109463062076063803",
+          "2109463834926964943"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Id6lex5fJL",
+              "end": 100,
+              "expanded_url": "https://x.com/jxmo1141/status/2109463834926964943/photo/1",
+              "media_key": "3_2109463824772497408",
+              "start": 77,
+              "url": "https://t.co/Id6lex5fJL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109463834926964943",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109463824772497408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "前段时间发生了点事。\n长话短说就是被一个我认为很好的朋友，可以交付情感和信任的朋友单删了。\n我们是在x上认识的，ta找的我聊天，同时要到了我的联系方式。\n最初我很难过，非常非常难过。我哭了一晚上。因此周日的加班我都没有去。infp虽然三次对外人很社恐，但是一旦深交就会产生情感依赖。我真的很伤心。我通过朋友来寻找依赖，很巧当时没有朋友可以帮助我。\n所以我就想通过解离来逃脱现实。我尝试了一些不太好的药物联用，当然当时就是想都无所谓了。\n我最开始是哭，我认为我失去了一个可以交付感情的朋友，一个知心知底的朋友。我哭了很久很久。最开始太阳还没落山，到后来我的室友到家陪着我，再到后来过了零点。\n后来可能是药效上来了，我哭不出来了就开始解离。我躺在床上还是很难过。室友见我情绪好了，就开始问我发生了什么。我就给他看了聊天记录，说了我的伤心我的难过。\n他说：“这和你没有关系啊，是ta先想进一步的，是ta主动提出要和你结婚，要与你打电话煲电话粥，而且你最初还画过界限明确禁止过，所以这些都与你没关系，你只是被骗感情了而已。甚至最后给出的单删理由还是害怕亲密关系，这多荒唐”\n但是…\n“但是什么啊，你朋友不是早跟你说了吗，上来就吐苦水这种人没必要交，你不该因此来伤心”\n但是…\n我还是到底认为是失去了一个这么一个可以深交的朋友。我只能从我身上做出改变。\n我不知道ta能不能看到（早把我屏蔽了）但是怕亲密关系这种理由到底也是真的站不住脚，我希望你可以选个更好的理由。\n就是这样。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 261,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "前段时间发生了点事。\n长话短说就是被一个我认为很好的朋友，可以交付情感和信任的朋友单删了。\n我们是在x上认识的，ta找的我聊天，同时要到了我的联系方式。 https://t.co/Id6lex5fJL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2109558969022963841",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 40,
+          "like_count": 6112,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 4518
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-30T03:31:25.000Z",
+        "description": "👋嗨！这里是介墨！！！\n一般是日常、幻想和一些碎碎念，会有一部分负能量的帖子。\n希望可以多聊聊天交朋友哇！也可以小窗私聊我呀！",
+        "id": "1133938939184726016",
+        "is_identity_verified": false,
+        "location": "希望是你心里",
+        "most_recent_tweet_id": "2109535449534566484",
+        "name": "没有蓝莓也没有酒",
+        "pinned_tweet_id": "2108906434260033916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133938939184726016/1781012692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094135381331677184/99A4Mwmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 620,
+          "like_count": 2943,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 1203
+        },
+        "url": "",
+        "username": "jxmo1141",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2116417295975362794",
+    "created_at": "2026-10-31T13:33:52.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T14:33:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116524054362698022"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1910737048006516738",
+          "start": 0,
+          "username": "Minorikoy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116524054362698022",
+    "in_reply_to_user_id": "1910737048006516738",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116417295975362794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minorikoy 抱抱你～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2116417295975362794",
+        "created_at": "2026-10-31T13:33:52.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:33:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116524054362698022"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1910737048006516738",
+              "start": 0,
+              "username": "Minorikoy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116524054362698022",
+        "in_reply_to_user_id": "1910737048006516738",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116417295975362794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minorikoy 抱抱你～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910737048006516738",
+        "conversation_id": "2116417295975362794",
+        "created_at": "2026-10-31T06:29:39.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T07:29:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116417295975362794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "披着友情外衣的情感寄生..., 视频播放量 62340、弹幕量 28、点赞数 2579、投硬币枚数 203、收藏人数 1910、转发人数 411, 视频作者 心理日记馆, 作者简介 1.每篇日记都是从心理疗愈自己 3.自制视频、内容与配音，请尊重原创 3.私自搬运/盗视频，必究！，相关视频：ta的冷静显得你像个\"疯子\"...，不是没感觉，你只是把自己藏得太深了...，这些下意识其实都是不喜欢，真正的朋友，究竟是什么样？，假性亲密关系：看起来很亲，其实很远，让你持久上瘾的，从不是脸，而是心理感受...，你有这种朋友吗？警惕这种假性亲密，那个笑的最开心的人，或许内心最悲伤...，男生若真的喜欢一个女孩，绝对体现出一种克制，高敏感人...是什么样的心理呢？",
+              "display_url": "bilibili.com/video/BV16fLc6…",
+              "end": 58,
+              "expanded_url": "https://www.bilibili.com/video/BV16fLc61EcE",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2116417301578948608/jcs5lVO7?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116417301578948608/jcs5lVO7?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 35,
+              "status": 200,
+              "title": "披着友情外衣的情感寄生..._哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV16fLc61EcE/",
+              "url": "https://t.co/K3RIsk71tE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116417295975362794",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 85,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不敢和别人深入交朋友就是因为这样，既要又要，我好像被爱啊(Ｔ▽Ｔ)\nhttps://t.co/K3RIsk71tE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2116524054362698022",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 42,
+          "like_count": 6448,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 4874
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T16:50:11.000Z",
+        "description": "",
+        "id": "1910737048006516738",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2116520350687347122",
+        "name": "Night Butterflies",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910737048006516738/1792945108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108572746750070785/FlNa4nNI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 446,
+          "like_count": 2481,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "Minorikoy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108461355145859072"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2108461368483733636",
+    "created_at": "2026-10-09T07:35:38.000Z",
+    "display_text_range": [
+      0,
+      228
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T08:35:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108461368483733636"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "歌曲名《SLOW MOTION (CASTLE. Remix)》，由 Jonah Marais、Castle. 演唱，收录于《SLOW MOTION REMIXES》专辑中，《SLOW MOTION (CASTLE. Remix)》下载，《SLOW MOTION (CASTLE. Remix)》在线试听，更多SLOW MOTION (CASTLE. Remix)相关歌曲推荐，尽在网易云音乐",
+          "display_url": "163cn.tv/bid6NEGV",
+          "end": 228,
+          "expanded_url": "https://163cn.tv/bid6NEGV",
+          "start": 205,
+          "status": 200,
+          "title": "SLOW MOTION (CASTLE. Remix) - Jonah Marais/Castle. - 单曲 - 网易云音乐",
+          "unwound_url": "https://y.music.163.com/m/song?id=2674852803&uct2=13%2B1PzQIyVgm4YgtCzAmdA%3D%3D&fx-wechatnew=t1&fx-wxqd=&fx-wordtest=&fx-listentest=t3&ts-wakeup=t1&H5_DownloadVIPGift=&playerUIModeId=5623502&PlayerStyles_SynchronousSharing=t3&dlt=0846&app_version=9.5.61&sc=wm&tn=",
+          "url": "https://t.co/qVJBdn77yR"
+        },
+        {
+          "display_url": "pic.x.com/ExtjGUnG3k",
+          "end": 252,
+          "expanded_url": "https://x.com/lei47076/status/2108461368483733636/photo/1",
+          "media_key": "3_2108461355145859072",
+          "start": 229,
+          "url": "https://t.co/ExtjGUnG3k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108461368483733636",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2108461355145859072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "“在起飞前降落，于出发前抵达。”\n\nCan't believe my eyes, running around the sun.\nEveryone I know runs, everyone I know runs.\nAt the speed of light, can we just have some fun.\nEveryone slow motion, everyone slow motion.\n\n https://t.co/qVJBdn77yR https://t.co/ExtjGUnG3k"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2108461355145859072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULCbnAbkAABGH6.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108461355145859072"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2108461368483733636",
+        "created_at": "2026-10-09T07:35:38.000Z",
+        "display_text_range": [
+          0,
+          228
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T08:35:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108461368483733636"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "歌曲名《SLOW MOTION (CASTLE. Remix)》，由 Jonah Marais、Castle. 演唱，收录于《SLOW MOTION REMIXES》专辑中，《SLOW MOTION (CASTLE. Remix)》下载，《SLOW MOTION (CASTLE. Remix)》在线试听，更多SLOW MOTION (CASTLE. Remix)相关歌曲推荐，尽在网易云音乐",
+              "display_url": "163cn.tv/bid6NEGV",
+              "end": 228,
+              "expanded_url": "https://163cn.tv/bid6NEGV",
+              "start": 205,
+              "status": 200,
+              "title": "SLOW MOTION (CASTLE. Remix) - Jonah Marais/Castle. - 单曲 - 网易云音乐",
+              "unwound_url": "https://y.music.163.com/m/song?id=2674852803&uct2=13%2B1PzQIyVgm4YgtCzAmdA%3D%3D&fx-wechatnew=t1&fx-wxqd=&fx-wordtest=&fx-listentest=t3&ts-wakeup=t1&H5_DownloadVIPGift=&playerUIModeId=5623502&PlayerStyles_SynchronousSharing=t3&dlt=0846&app_version=9.5.61&sc=wm&tn=",
+              "url": "https://t.co/qVJBdn77yR"
+            },
+            {
+              "display_url": "pic.x.com/ExtjGUnG3k",
+              "end": 252,
+              "expanded_url": "https://x.com/lei47076/status/2108461368483733636/photo/1",
+              "media_key": "3_2108461355145859072",
+              "start": 229,
+              "url": "https://t.co/ExtjGUnG3k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108461368483733636",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108461355145859072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“在起飞前降落，于出发前抵达。”\n\nCan't believe my eyes, running around the sun.\nEveryone I know runs, everyone I know runs.\nAt the speed of light, can we just have some fun.\nEveryone slow motion, everyone slow motion.\n\n https://t.co/qVJBdn77yR https://t.co/ExtjGUnG3k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2108461368483733636",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1785674513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 40,
+          "like_count": 5905,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 4339
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

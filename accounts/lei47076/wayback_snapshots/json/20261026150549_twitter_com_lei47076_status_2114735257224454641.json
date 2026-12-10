@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2114662093765189737",
+    "created_at": "2026-10-26T15:05:49.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:05:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114735257224454641"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2000729757655453696",
+          "start": 0,
+          "username": "thantos_2518"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114735257224454641",
+    "in_reply_to_user_id": "2000729757655453696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114662093765189737",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thantos_2518 抱抱你～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2114662093765189737",
+        "created_at": "2026-10-26T15:05:49.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:05:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114735257224454641"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2000729757655453696",
+              "start": 0,
+              "username": "thantos_2518"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114735257224454641",
+        "in_reply_to_user_id": "2000729757655453696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114662093765189737",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thantos_2518 抱抱你～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000729757655453696",
+        "conversation_id": "2114662093765189737",
+        "created_at": "2026-10-26T10:15:06.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:15:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114662093765189737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/thantos_2518/s…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/thantos_2518/status/2114621055050621301",
+              "start": 34,
+              "url": "https://t.co/1T8vzByPfP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114662093765189737",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 350,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114621055050621301",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我就只是说说的啦，我没什么的了\n看见一些安慰我的有些受宠若惊的呢🥰 https://t.co/1T8vzByPfP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/休息/睡觉/看视频\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2114735257224454641",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 41,
+          "like_count": 6362,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 4777
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-16T00:49:12.000Z",
+        "description": "喜欢可爱的人和物.2007.2.18出厂男性  .友跨.\n时间消耗在：galgame/pjsk/arknights等...\n对人友好.喜欢魔裁.东方project.欢迎私信和我聊天 看成分互fo\n心理疾病史：|抑郁|双相|躁郁| 愿大家越来越好的\n提问箱：https://t.co/dVAEMLgKFn",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thantos_ovo",
+                "end": 151,
+                "expanded_url": "https://ngl.link/thantos_ovo",
+                "start": 128,
+                "url": "https://t.co/dVAEMLgKFn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thantos_ovo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/thantos_ovo",
+                "start": 0,
+                "url": "https://t.co/dVAEMLgKFn"
+              }
+            ]
+          }
+        },
+        "id": "2000729757655453696",
+        "is_identity_verified": false,
+        "location": "the moon",
+        "most_recent_tweet_id": "2114708590804242526",
+        "name": "thantos_ovo",
+        "pinned_tweet_id": "2101512655697760317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000729757655453696/1788832953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099330598255116288/vPQYgTFl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 505,
+          "following_count": 260,
+          "like_count": 3884,
+          "listed_count": 2,
+          "media_count": 143,
+          "tweet_count": 1994
+        },
+        "url": "https://t.co/dVAEMLgKFn",
+        "username": "thantos_2518",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2109581899324899328"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2109581938126426588",
+    "created_at": "2026-10-12T09:48:22.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T10:48:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109581938126426588"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "原创：@张卡斯 ，直达：BV1Bfjq6LEDi动画：@蒙德砍壬 直达：BV1drpn65ErX音色参考：ssr大肥鱼音色 ：BV1PPYM6EEUR模型来源：@ZipZipPipe, 视频播放量 253929、弹幕量 90、点赞数 41491、投硬币枚数 9202、收藏人数 20732、转发人数 2768, 视频作者 星落落_oi, 作者简介 大肥鱼好可爱！我要给她完整的一生！大肥鱼音色正在训练中！敬请期待！，相关视频：deepseek 翻唱《人是猫》完整版，大肥鱼觉得人和猫一样可爱,所以人是猫，【洛天依原创】人是猫，大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】，【卡拉彼丘】人是猫？，【音mad】群友是猪！？，【补档】梁圣与大肥鱼合唱APT，支持大肥鱼谢谢喵，意气风发啊大肥鱼，但可别高兴得太早，若要DeepSeek谈论爱的话，🐳DeepSeek大肥鱼🐳自己肯定感爆上げ↑↑しゅきしゅきソング，GPT驯服DeepSeek片段泄漏",
+          "display_url": "b23.tv/b281Uh5",
+          "end": 45,
+          "expanded_url": "https://b23.tv/b281Uh5",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2109581951464349696/Snh0z9Nc?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109581951464349696/Snh0z9Nc?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 22,
+          "status": 200,
+          "title": "deepseek 翻唱《人是猫》真完整版，大肥鱼觉得人和猫一样可爱,所以人是猫_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV1fYpn6SEk9/?-Arouter=story&buvid=XU54775562BDFEBAE48193CE78B728C032222&from_spmid=tm.recommend.0.0&is_story_h5=false&mid=HMWJa1eoIEXVaTAbF%2FDywQ%3D%3D&p=1&plat_id=163&share_from=ugc&share_medium=android&share_plat=android&share_session_id=cd79b8ae-939e-4c3d-9e3d-e658178d5614&share_source=GENERIC&share_tag=s_i&spmid=main.ugc-video-detail-vertical.0.0&timestamp=1791798460&unique_k=b281Uh5&up_id=30584746",
+          "url": "https://t.co/1h8MLi6wah"
+        },
+        {
+          "display_url": "pic.x.com/j99qiP14JH",
+          "end": 69,
+          "expanded_url": "https://x.com/lei47076/status/2109581938126426588/photo/1",
+          "media_key": "16_2109581899324899328",
+          "start": 46,
+          "url": "https://t.co/j99qiP14JH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109581938126426588",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2109581899324899328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "大肥鱼觉得人和猫一样可爱,所以人是猫。\n\n https://t.co/1h8MLi6wah https://t.co/j99qiP14JH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 318,
+        "media_key": "16_2109581899324899328",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUa9j3XawAAVDJI.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUa9j3XawAAVDJI.mp4"
+          }
+        ],
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2109581899324899328"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2109581938126426588",
+        "created_at": "2026-10-12T09:48:22.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T10:48:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109581938126426588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "原创：@张卡斯 ，直达：BV1Bfjq6LEDi动画：@蒙德砍壬 直达：BV1drpn65ErX音色参考：ssr大肥鱼音色 ：BV1PPYM6EEUR模型来源：@ZipZipPipe, 视频播放量 253929、弹幕量 90、点赞数 41491、投硬币枚数 9202、收藏人数 20732、转发人数 2768, 视频作者 星落落_oi, 作者简介 大肥鱼好可爱！我要给她完整的一生！大肥鱼音色正在训练中！敬请期待！，相关视频：deepseek 翻唱《人是猫》完整版，大肥鱼觉得人和猫一样可爱,所以人是猫，【洛天依原创】人是猫，大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】，【卡拉彼丘】人是猫？，【音mad】群友是猪！？，【补档】梁圣与大肥鱼合唱APT，支持大肥鱼谢谢喵，意气风发啊大肥鱼，但可别高兴得太早，若要DeepSeek谈论爱的话，🐳DeepSeek大肥鱼🐳自己肯定感爆上げ↑↑しゅきしゅきソング，GPT驯服DeepSeek片段泄漏",
+              "display_url": "b23.tv/b281Uh5",
+              "end": 45,
+              "expanded_url": "https://b23.tv/b281Uh5",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2109581951464349696/Snh0z9Nc?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109581951464349696/Snh0z9Nc?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 22,
+              "status": 200,
+              "title": "deepseek 翻唱《人是猫》真完整版，大肥鱼觉得人和猫一样可爱,所以人是猫_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1fYpn6SEk9/?-Arouter=story&buvid=XU54775562BDFEBAE48193CE78B728C032222&from_spmid=tm.recommend.0.0&is_story_h5=false&mid=HMWJa1eoIEXVaTAbF%2FDywQ%3D%3D&p=1&plat_id=163&share_from=ugc&share_medium=android&share_plat=android&share_session_id=cd79b8ae-939e-4c3d-9e3d-e658178d5614&share_source=GENERIC&share_tag=s_i&spmid=main.ugc-video-detail-vertical.0.0&timestamp=1791798460&unique_k=b281Uh5&up_id=30584746",
+              "url": "https://t.co/1h8MLi6wah"
+            },
+            {
+              "display_url": "pic.x.com/j99qiP14JH",
+              "end": 69,
+              "expanded_url": "https://x.com/lei47076/status/2109581938126426588/photo/1",
+              "media_key": "16_2109581899324899328",
+              "start": 46,
+              "url": "https://t.co/j99qiP14JH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109581938126426588",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2109581899324899328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大肥鱼觉得人和猫一样可爱,所以人是猫。\n\n https://t.co/1h8MLi6wah https://t.co/j99qiP14JH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2109581938126426588",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 40,
+          "like_count": 6116,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 4521
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

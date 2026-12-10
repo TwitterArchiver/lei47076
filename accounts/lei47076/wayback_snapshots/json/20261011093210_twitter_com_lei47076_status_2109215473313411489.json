@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2109215473313411489",
+    "created_at": "2026-10-11T09:32:10.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:32:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109215473313411489"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 132,
+          "id": "1720665183188922368",
+          "start": 127,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/GEACPS1940629/…",
+          "end": 156,
+          "expanded_url": "https://twitter.com/GEACPS1940629/status/2109155174589853974",
+          "start": 133,
+          "url": "https://t.co/tc2SNbR9zV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109215473313411489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109155174589853974",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "請分析這個帳號近期的貼文和回覆以及 profile, 並試著描述以下內容\n 性別:\n 實際年齡:\n 心理年齡:\n 興趣愛好:\n 性格:\n 優點:\n 缺點:\n 智商 (可估算, 請給出各群指數) :\n 描述我的合適形容詞:\n 瘋癲度 (1~100) :\n @grok https://t.co/tc2SNbR9zV"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2109215473313411489",
+        "created_at": "2026-10-11T09:32:10.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:32:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109215473313411489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 132,
+              "id": "1720665183188922368",
+              "start": 127,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/GEACPS1940629/…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/GEACPS1940629/status/2109155174589853974",
+              "start": 133,
+              "url": "https://t.co/tc2SNbR9zV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109215473313411489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109155174589853974",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "請分析這個帳號近期的貼文和回覆以及 profile, 並試著描述以下內容\n 性別:\n 實際年齡:\n 心理年齡:\n 興趣愛好:\n 性格:\n 優點:\n 缺點:\n 智商 (可估算, 請給出各群指數) :\n 描述我的合適形容詞:\n 瘋癲度 (1~100) :\n @grok https://t.co/tc2SNbR9zV"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1677270742705270784",
+        "conversation_id": "2109155174589853974",
+        "created_at": "2026-10-11T05:32:34.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:32:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109155174589853974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 132,
+              "id": "1720665183188922368",
+              "start": 127,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/_korekuni_ryuj…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/_korekuni_ryuji/status/2109128345925431692",
+              "start": 133,
+              "url": "https://t.co/ESBl2NYojZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109155174589853974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 232,
+          "like_count": 5,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109128345925431692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "請分析這個帳號近期的貼文和回覆以及 profile, 並試著描述以下內容\n 性別:\n 實際年齡:\n 心理年齡:\n 興趣愛好:\n 性格:\n 優點:\n 缺點:\n 智商 (可估算, 請給出各群指數) :\n 描述我的合適形容詞:\n 瘋癲度 (1~100) :\n @grok https://t.co/ESBl2NYojZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2109215473313411489",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 40,
+          "like_count": 6014,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 4443
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-07T10:58:18.000Z",
+        "description": "@撐雨傘的湯普尼🇺🇸🇪🇺🇺🇦 的小號丨不談政治，鍵政人請遠離｜心理狀態很糟糕，想讓人安慰，Telegram的鏈接就放在這了，和我聊聊天吧🥺\n\n小號：@TenpennyL62429\n\n提問箱：https://t.co/zN1fnV0uNx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 74,
+                "username": "TenpennyL62429"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/mr.tenpenny2",
+                "end": 118,
+                "expanded_url": "https://ngl.link/mr.tenpenny2",
+                "start": 95,
+                "url": "https://t.co/zN1fnV0uNx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/xi1939",
+                "end": 23,
+                "expanded_url": "http://telegram.me/xi1939",
+                "start": 0,
+                "url": "https://t.co/qNSceYpy5B"
+              }
+            ]
+          }
+        },
+        "id": "1677270742705270784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109198193917661499",
+        "name": "Mr.湯普尼▐┛",
+        "pinned_tweet_id": "1954982607738847246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677270742705270784/1737476278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003522899798269952/v4chWipq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 915,
+          "following_count": 7137,
+          "like_count": 120913,
+          "listed_count": 3,
+          "media_count": 4907,
+          "tweet_count": 13222
+        },
+        "url": "https://t.co/qNSceYpy5B",
+        "username": "GEACPS1940629",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109215489209606504",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9154359,
+          "following_count": 4,
+          "like_count": 145,
+          "listed_count": 7781,
+          "media_count": 3999869,
+          "tweet_count": 140242451
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

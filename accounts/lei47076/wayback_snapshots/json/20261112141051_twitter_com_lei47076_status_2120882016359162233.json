@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120818026887213230",
+    "created_at": "2026-11-12T14:10:51.000Z",
+    "display_text_range": [
+      24,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:10:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120882016359162233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2089689306839617536",
+          "start": 0,
+          "username": "CodeFurioso"
+        },
+        {
+          "end": 23,
+          "id": "1755853048277331968",
+          "start": 13,
+          "username": "miaodeisu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120882016359162233",
+    "in_reply_to_user_id": "2089689306839617536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120881702029656333",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CodeFurioso @miaodeisu 叔叔好(｡•ᴗ•｡)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120818026887213230",
+        "created_at": "2026-11-12T14:10:51.000Z",
+        "display_text_range": [
+          24,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:10:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120882016359162233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2089689306839617536",
+              "start": 0,
+              "username": "CodeFurioso"
+            },
+            {
+              "end": 23,
+              "id": "1755853048277331968",
+              "start": 13,
+              "username": "miaodeisu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120882016359162233",
+        "in_reply_to_user_id": "2089689306839617536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120881702029656333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CodeFurioso @miaodeisu 叔叔好(｡•ᴗ•｡)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089689306839617536",
+        "conversation_id": "2120818026887213230",
+        "created_at": "2026-11-12T14:09:36.000Z",
+        "display_text_range": [
+          21,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:09:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120881702029656333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2020175811878481922",
+              "start": 0,
+              "username": "lei47076"
+            },
+            {
+              "end": 20,
+              "id": "1755853048277331968",
+              "start": 10,
+              "username": "miaodeisu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120881702029656333",
+        "in_reply_to_user_id": "2020175811878481922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120820394865098817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei47076 @miaodeisu 在我眼中你們全都是小孩子 😇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/喝茶/吃糕点/看小说\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n❤️：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2120882016359162233",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 44,
+          "like_count": 6969,
+          "listed_count": 0,
+          "media_count": 176,
+          "tweet_count": 5468
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T12:27:23.000Z",
+        "description": "十年方案架構師｜重度可樂成癮｜堅定蘋果迷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rusty-probe.pages.dev",
+                "end": 23,
+                "expanded_url": "https://rusty-probe.pages.dev",
+                "start": 0,
+                "url": "https://t.co/RwODvc8uCN"
+              }
+            ]
+          }
+        },
+        "id": "2089689306839617536",
+        "is_identity_verified": false,
+        "location": "Brisbane, Queensland",
+        "most_recent_tweet_id": "2120881902546780309",
+        "name": "七步之內槍又準又快",
+        "pinned_tweet_id": "2118142757852385710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089689306839617536/1792469275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112406168287252480/VyyhK772_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 174,
+          "like_count": 606,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1092
+        },
+        "url": "https://t.co/RwODvc8uCN",
+        "username": "CodeFurioso",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-09T07:16:20.000Z",
+        "description": "(｡･ω･｡)DM查成分回fo！默认不回除非泥很经常和我玩\n❌社交能力有限不闲聊非必要私信禁止｜误ban致歉\n@ice_cakiiiirkk只过熟人( ˙꒳˙ )つ)`꒳˙ )｜别打探任何现生相关\n請不要注意我的垃圾｜⬇️提问箱｜不蓝v互关",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "ice_cakiiiirkk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/iceee_r_kkeca",
+                "end": 23,
+                "expanded_url": "https://ngl.link/iceee_r_kkeca",
+                "start": 0,
+                "url": "https://t.co/f2NVo3yXfq"
+              }
+            ]
+          }
+        },
+        "id": "1755853048277331968",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2120881765032280249",
+        "name": "ドーナツホール",
+        "pinned_tweet_id": "2106635492255211960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755853048277331968/1794458850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120739035631222784/Rz0cvUyK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 173,
+          "like_count": 13437,
+          "listed_count": 0,
+          "media_count": 345,
+          "tweet_count": 9208
+        },
+        "url": "https://t.co/f2NVo3yXfq",
+        "username": "miaodeisu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

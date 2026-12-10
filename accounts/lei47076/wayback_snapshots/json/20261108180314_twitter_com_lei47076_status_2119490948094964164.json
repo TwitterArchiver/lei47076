@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2119415467102306447",
+    "created_at": "2026-11-08T18:03:14.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T19:03:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119490948094964164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2035888032780529664",
+          "start": 0,
+          "username": "ELRapenty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119490948094964164",
+    "in_reply_to_user_id": "2035888032780529664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119415467102306447",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ELRapenty 咱爱喝东方树叶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2119415467102306447",
+        "created_at": "2026-11-08T18:03:14.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T19:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119490948094964164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2035888032780529664",
+              "start": 0,
+              "username": "ELRapenty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119490948094964164",
+        "in_reply_to_user_id": "2035888032780529664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119415467102306447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ELRapenty 咱爱喝东方树叶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035888032780529664",
+        "conversation_id": "2119415467102306447",
+        "created_at": "2026-11-08T13:03:18.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:03:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119415467102306447"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119415467102306447",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 454,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我心目中饮料顺位：\n1.薄荷金银花冰红茶\n2.绿茶\n3.康师傅乳酸菌\n4.无糖冰红茶/可乐\n5.其他"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067\n\n天生我材没有用，千金散尽回不来。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2119490948094964164",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 42,
+          "like_count": 6672,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 5142
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T01:15:31.000Z",
+        "description": "bice是我的口癖。不nice的意思/callme EL/07/\n薄荷🌱全肯定！！！\n爱无能产物/音游/maimai冲击w6ing/酒精奴隶/欢迎来互fo/无条件回fo/欢迎和我交友/\n拥有过抑郁史但已痊愈，DM可以为您提供帮助。\n直fo致歉就是喜欢您的文字。\n祝您今日安康。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/el731",
+                "end": 23,
+                "expanded_url": "https://ngl.link/el731",
+                "start": 0,
+                "url": "https://t.co/8ypJqtcfWC"
+              }
+            ]
+          }
+        },
+        "id": "2035888032780529664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119451065066365437",
+        "name": "EL_73",
+        "pinned_tweet_id": "2119333985323295021",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035888032780529664/1794025531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106402162704359424/fdiDCcxt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 337,
+          "like_count": 1710,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 655
+        },
+        "url": "https://t.co/8ypJqtcfWC",
+        "username": "ELRapenty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

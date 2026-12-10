@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2109884394181984256",
+        "16_2109884410858438656",
+        "16_2109884460313509888"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2109884484359479362",
+    "created_at": "2026-10-13T05:50:35.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:50:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109884484359479362"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mFbruzvO5M",
+          "end": 146,
+          "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+          "media_key": "16_2109884394181984256",
+          "start": 123,
+          "url": "https://t.co/mFbruzvO5M"
+        },
+        {
+          "display_url": "pic.x.com/mFbruzvO5M",
+          "end": 146,
+          "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+          "media_key": "16_2109884410858438656",
+          "start": 123,
+          "url": "https://t.co/mFbruzvO5M"
+        },
+        {
+          "display_url": "pic.x.com/mFbruzvO5M",
+          "end": 146,
+          "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+          "media_key": "16_2109884460313509888",
+          "start": 123,
+          "url": "https://t.co/mFbruzvO5M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109884484359479362",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2109884394181984256"
+      },
+      {
+        "media_key": "16_2109884410858438656"
+      },
+      {
+        "media_key": "16_2109884460313509888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨日一去不复回～\noh yeah year~\n开心比什么都贵～\n覆水不能再收回～\noh yeah year～\n桃花谢了有玫瑰～\n人生几十年总会有风雨来陪 哦↑↑↑\n潇潇洒洒赴会今不醉不归 嘿↑↑↑\n往事后不后悔慢慢去体会，此刻朋友这杯酒最珍贵！ https://t.co/mFbruzvO5M"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "16_2109884394181984256",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUfQrYhbgAAIJmH.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUfQrYhbgAAIJmH.mp4"
+          }
+        ],
+        "width": 1000
+      },
+      {
+        "height": 542,
+        "media_key": "16_2109884410858438656",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUfQsWpaAAAFsVv.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUfQsWpaAAAFsVv.mp4"
+          }
+        ],
+        "width": 960
+      },
+      {
+        "height": 640,
+        "media_key": "16_2109884460313509888",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUfQvO4agAAktTZ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUfQvO4agAAktTZ.mp4"
+          }
+        ],
+        "width": 518
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2109884394181984256",
+            "16_2109884410858438656",
+            "16_2109884460313509888"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2109884484359479362",
+        "created_at": "2026-10-13T05:50:35.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:50:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109884484359479362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mFbruzvO5M",
+              "end": 146,
+              "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+              "media_key": "16_2109884394181984256",
+              "start": 123,
+              "url": "https://t.co/mFbruzvO5M"
+            },
+            {
+              "display_url": "pic.x.com/mFbruzvO5M",
+              "end": 146,
+              "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+              "media_key": "16_2109884410858438656",
+              "start": 123,
+              "url": "https://t.co/mFbruzvO5M"
+            },
+            {
+              "display_url": "pic.x.com/mFbruzvO5M",
+              "end": 146,
+              "expanded_url": "https://x.com/lei47076/status/2109884484359479362/photo/1",
+              "media_key": "16_2109884460313509888",
+              "start": 123,
+              "url": "https://t.co/mFbruzvO5M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109884484359479362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2109884394181984256"
+          },
+          {
+            "media_key": "16_2109884410858438656"
+          },
+          {
+            "media_key": "16_2109884460313509888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨日一去不复回～\noh yeah year~\n开心比什么都贵～\n覆水不能再收回～\noh yeah year～\n桃花谢了有玫瑰～\n人生几十年总会有风雨来陪 哦↑↑↑\n潇潇洒洒赴会今不醉不归 嘿↑↑↑\n往事后不后悔慢慢去体会，此刻朋友这杯酒最珍贵！ https://t.co/mFbruzvO5M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 131,
+                "start": 122,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2109884484359479362",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 39,
+          "like_count": 6151,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 4557
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

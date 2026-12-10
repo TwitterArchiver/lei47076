@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2116518565604139325",
+    "created_at": "2026-11-09T07:57:56.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T08:57:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119701006019964991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1696818325832261632",
+          "start": 0,
+          "username": "Yuuko_kitsune"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119701006019964991",
+    "in_reply_to_user_id": "1696818325832261632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116518565604139325",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuuko_kitsune 好看好看！\n拍拍你～"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3280,
+        "media_key": "3_2116518506607108096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9iXjLbYAA9Xxl.jpg",
+        "width": 2460
+      },
+      {
+        "height": 3280,
+        "media_key": "3_2116518519722622976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9iYUCaQAAcTg8.jpg",
+        "width": 2460
+      },
+      {
+        "height": 3280,
+        "media_key": "3_2116518534931247104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9iZMsbcAAFjuy.jpg",
+        "width": 2460
+      },
+      {
+        "height": 3280,
+        "media_key": "3_2116518550810882048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9iaH2bcAAfl8o.jpg",
+        "width": 2460
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2116518565604139325",
+        "created_at": "2026-11-09T07:57:56.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T08:57:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119701006019964991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1696818325832261632",
+              "start": 0,
+              "username": "Yuuko_kitsune"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119701006019964991",
+        "in_reply_to_user_id": "1696818325832261632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116518565604139325",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuuko_kitsune 好看好看！\n拍拍你～"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116518506607108096",
+            "3_2116518519722622976",
+            "3_2116518534931247104",
+            "3_2116518550810882048"
+          ]
+        },
+        "author_id": "1696818325832261632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2116518565604139325",
+        "created_at": "2026-10-31T13:12:03.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:12:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116518565604139325"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 58,
+              "start": 55,
+              "tag": "男娘"
+            },
+            {
+              "end": 66,
+              "start": 59,
+              "tag": "femboy"
+            },
+            {
+              "end": 71,
+              "start": 67,
+              "tag": "mtf"
+            },
+            {
+              "end": 76,
+              "start": 72,
+              "tag": "文学系"
+            },
+            {
+              "end": 80,
+              "start": 77,
+              "tag": "日常"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4COBsuFwHl",
+              "end": 104,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2116518565604139325/photo/1",
+              "media_key": "3_2116518506607108096",
+              "start": 81,
+              "url": "https://t.co/4COBsuFwHl"
+            },
+            {
+              "display_url": "pic.x.com/4COBsuFwHl",
+              "end": 104,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2116518565604139325/photo/1",
+              "media_key": "3_2116518519722622976",
+              "start": 81,
+              "url": "https://t.co/4COBsuFwHl"
+            },
+            {
+              "display_url": "pic.x.com/4COBsuFwHl",
+              "end": 104,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2116518565604139325/photo/1",
+              "media_key": "3_2116518534931247104",
+              "start": 81,
+              "url": "https://t.co/4COBsuFwHl"
+            },
+            {
+              "display_url": "pic.x.com/4COBsuFwHl",
+              "end": 104,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2116518565604139325/photo/1",
+              "media_key": "3_2116518550810882048",
+              "start": 81,
+              "url": "https://t.co/4COBsuFwHl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116518565604139325",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116518506607108096"
+          },
+          {
+            "media_key": "3_2116518519722622976"
+          },
+          {
+            "media_key": "3_2116518534931247104"
+          },
+          {
+            "media_key": "3_2116518550810882048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 14681,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "狐狸是文学少女！\n大家觉得哪一套更合适呢？肉色丝袜还是黑色丝袜？深色大衣还是浅色大衣？狐狸领带还是蝴蝶领带？\n#男娘 #femboy #mtf #文学系 #日常 https://t.co/4COBsuFwHl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067\n\n天生我材没有用，千金散尽回不来。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2119701006019964991",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 42,
+          "like_count": 6702,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 5173
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-30T09:33:23.000Z",
+        "description": "⚠️自傷行為⚠️/潜伏于这人世间的狐狸/复学中/MtX🏳️‍⚧️小证含糖HRT:2024.10.25/战地薯条/狐狸是神明大人派遣到人间的使者，所以狐狸是天使哦！难受的时候、痛苦的时候，来找狐狸吧。不设门槛",
+        "id": "1696818325832261632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119700396101034224",
+        "name": "有狐ハチ",
+        "pinned_tweet_id": "1804614998674846113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696818325832261632/1693389119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989377535579471872/0BhaEpqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2408,
+          "following_count": 808,
+          "like_count": 3399,
+          "listed_count": 7,
+          "media_count": 160,
+          "tweet_count": 583
+        },
+        "url": "",
+        "username": "Yuuko_kitsune",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

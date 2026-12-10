@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2113094002484596944",
+    "created_at": "2026-10-23T06:32:58.000Z",
+    "display_text_range": [
+      25,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T07:32:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113519028480446527"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2000729757655453696",
+          "start": 0,
+          "username": "thantos_2518"
+        },
+        {
+          "end": 24,
+          "id": "1170702806073761793",
+          "start": 14,
+          "username": "ReelogicF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113519028480446527",
+    "in_reply_to_user_id": "2000729757655453696",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113425270858563953",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thantos_2518 @ReelogicF wwwww"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2113094002484596944",
+        "created_at": "2026-10-23T06:32:58.000Z",
+        "display_text_range": [
+          25,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:32:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113519028480446527"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2000729757655453696",
+              "start": 0,
+              "username": "thantos_2518"
+            },
+            {
+              "end": 24,
+              "id": "1170702806073761793",
+              "start": 14,
+              "username": "ReelogicF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113519028480446527",
+        "in_reply_to_user_id": "2000729757655453696",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113425270858563953",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thantos_2518 @ReelogicF wwwww"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000729757655453696",
+        "conversation_id": "2113094002484596944",
+        "created_at": "2026-10-23T00:20:24.000Z",
+        "display_text_range": [
+          21,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T01:20:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113425270858563953"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1170702806073761793",
+              "start": 0,
+              "username": "ReelogicF"
+            },
+            {
+              "end": 20,
+              "id": "2020175811878481922",
+              "start": 11,
+              "username": "lei47076"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113425270858563953",
+        "in_reply_to_user_id": "1170702806073761793",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113216996821352759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ReelogicF @lei47076 富富"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 133,
+                "start": 124,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2113519028480446527",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 41,
+          "like_count": 6317,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 4721
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-16T00:49:12.000Z",
+        "description": "喜欢可爱的人和物.2007.2.18出厂男性  .友跨.\n时间消耗在：galgame/pjsk/arknights等...\n对人友好.喜欢魔裁.东方project.欢迎私信和我聊天 看成分互fo\n心理疾病史：|抑郁|双相|躁郁| 愿大家越来越好的\n提问箱：https://t.co/dVAEMLgKFn",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thantos_ovo",
+                "end": 151,
+                "expanded_url": "https://ngl.link/thantos_ovo",
+                "start": 128,
+                "url": "https://t.co/dVAEMLgKFn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thantos_ovo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/thantos_ovo",
+                "start": 0,
+                "url": "https://t.co/dVAEMLgKFn"
+              }
+            ]
+          }
+        },
+        "id": "2000729757655453696",
+        "is_identity_verified": false,
+        "location": "the moon",
+        "most_recent_tweet_id": "2113509858968543452",
+        "name": "thantos_ovo",
+        "pinned_tweet_id": "2101512655697760317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000729757655453696/1788832953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099330598255116288/vPQYgTFl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 499,
+          "following_count": 258,
+          "like_count": 3743,
+          "listed_count": 2,
+          "media_count": 140,
+          "tweet_count": 1919
+        },
+        "url": "https://t.co/dVAEMLgKFn",
+        "username": "thantos_2518",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-08T14:18:06.000Z",
+        "description": "Just another rather very ordinary person, yet breaking the Dimensional Wall! 打破次元壁！ 次元の壁さえ壊す！",
+        "id": "1170702806073761793",
+        "is_identity_verified": false,
+        "location": "Minato-ku, Tokyo",
+        "most_recent_tweet_id": "2113517961072005421",
+        "name": "爆ぜろリアル",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1170702806073761793/1711862258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774304653033017344/kYS9sMdM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 42,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 203
+        },
+        "url": "",
+        "username": "ReelogicF",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

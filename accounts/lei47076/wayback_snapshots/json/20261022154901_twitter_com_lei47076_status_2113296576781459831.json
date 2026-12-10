@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2113249152411062299",
+    "created_at": "2026-10-22T15:49:01.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:49:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113296576781459831"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1481914707539677185",
+          "start": 0,
+          "username": "KanoYumoe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113296576781459831",
+    "in_reply_to_user_id": "1481914707539677185",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113249152411062299",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KanoYumoe 抱抱姐姐~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2113249152411062299",
+        "created_at": "2026-10-22T15:49:01.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:49:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113296576781459831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1481914707539677185",
+              "start": 0,
+              "username": "KanoYumoe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113296576781459831",
+        "in_reply_to_user_id": "1481914707539677185",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113249152411062299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KanoYumoe 抱抱姐姐~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1481914707539677185",
+        "conversation_id": "2113249152411062299",
+        "created_at": "2026-10-22T12:40:34.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T13:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113249152411062299"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Your browser is outdated and may not display this website correctly. Please use a newer version of your browser or operating system. 欢迎来到 MtF.wiki．我们试图整理汇总女性倾向跨性别的相关资料，为大家提供更好的帮助~ MtF.wiki 的内容仅 供参考，可能存在过时或不准确的信息，请谨慎甄别。",
+              "display_url": "mtf.wiki/zh-cn",
+              "end": 49,
+              "expanded_url": "https://mtf.wiki/zh-cn",
+              "start": 26,
+              "status": 200,
+              "title": "MtF.wiki",
+              "unwound_url": "https://mtf.wiki/zh-cn",
+              "url": "https://t.co/EAVylzkiSA"
+            },
+            {
+              "description": "提供基于 WPATH SOC 8 与 Endocrine Society 的跨性别女性 HRT 安全减害指南。包含用药路径、剂量建议上限、血检自查与中国友好医疗资源，助你温和、科学地呵护身体。",
+              "display_url": "hrtyaku.com/zh",
+              "end": 81,
+              "expanded_url": "https://hrtyaku.com/zh",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2113247240126910464/i4EJQPWc?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113247240126910464/i4EJQPWc?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 58,
+              "status": 200,
+              "title": "HRT药典 — 跨性别女性安全且温和的 HRT 循证减害指南",
+              "unwound_url": "https://hrtyaku.com/zh",
+              "url": "https://t.co/VX4ac3jh4R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113249152411062299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 2988,
+          "like_count": 55,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "各位所有用药的问题都推荐大家看一下mtfwiki：\nhttps://t.co/EAVylzkiSA\n和hrt药典：\nhttps://t.co/VX4ac3jh4R\n这两个资料站哦。\n前人的总结比我模糊的经验之谈好太多啦，用药问题我只能给个大概的建议呢。\n\n（还有我的QQ又被关了三天呢，坏哦…）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 133,
+                "start": 124,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2113296576781459831",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 41,
+          "like_count": 6312,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 4712
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-14T09:03:05.000Z",
+        "description": "MTF，药跨。经常深夜出没，头像是自设。因为有稳定工作，所以想为大家提供力所能及的帮助，也想成为大家生活中意外的小确幸。\n会及时的互关哦，每一条友善的私信都会认真回复哦。\n早上好，中午好，晚上好。在这个世界上总有人喜欢你，只是你还未曾遇见，和我一起再等等好吗？\n\n联系方式（企鹅）：752771872（风铃🎐）",
+        "id": "1481914707539677185",
+        "is_identity_verified": false,
+        "location": "兰山区",
+        "most_recent_tweet_id": "2113249152411062299",
+        "name": "今天也要吃饱🍥🎐",
+        "pinned_tweet_id": "2107040654010228769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481914707539677185/1786579000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092787604756582400/40GT1Iq6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1184,
+          "following_count": 605,
+          "like_count": 6577,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 1174
+        },
+        "url": "",
+        "username": "KanoYumoe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

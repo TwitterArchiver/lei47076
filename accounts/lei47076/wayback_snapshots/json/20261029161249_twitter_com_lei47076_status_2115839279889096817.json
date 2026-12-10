@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2115839264068161536"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2115735658153271573",
+    "created_at": "2026-10-29T16:12:49.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T17:12:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115839279889096817"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048047043600617472",
+          "start": 0,
+          "username": "Ainoz_a148"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6Jj5PoeAl3",
+          "end": 47,
+          "expanded_url": "https://x.com/lei47076/status/2115839279889096817/photo/1",
+          "media_key": "16_2115839264068161536",
+          "start": 24,
+          "url": "https://t.co/6Jj5PoeAl3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115839279889096817",
+    "in_reply_to_user_id": "2048047043600617472",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2115839264068161536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115814311721632197",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ainoz_a148 不用谢！\n我们可是朋友 https://t.co/6Jj5PoeAl3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "16_2115839264068161536",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVz4mbibUAAMlI1.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVz4mbibUAAMlI1.mp4"
+          }
+        ],
+        "width": 1020
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2115839264068161536"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2115735658153271573",
+        "created_at": "2026-10-29T16:12:49.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T17:12:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115839279889096817"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048047043600617472",
+              "start": 0,
+              "username": "Ainoz_a148"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Jj5PoeAl3",
+              "end": 47,
+              "expanded_url": "https://x.com/lei47076/status/2115839279889096817/photo/1",
+              "media_key": "16_2115839264068161536",
+              "start": 24,
+              "url": "https://t.co/6Jj5PoeAl3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115839279889096817",
+        "in_reply_to_user_id": "2048047043600617472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2115839264068161536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115814311721632197",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ainoz_a148 不用谢！\n我们可是朋友 https://t.co/6Jj5PoeAl3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048047043600617472",
+        "conversation_id": "2115735658153271573",
+        "created_at": "2026-10-29T14:33:36.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115814311721632197"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2020175811878481922",
+              "start": 0,
+              "username": "lei47076"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115814311721632197",
+        "in_reply_to_user_id": "2020175811878481922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115795417145479333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei47076 谢谢…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/休息/睡觉/看视频\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2115839279889096817",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 42,
+          "like_count": 6419,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 4841
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T14:32:14.000Z",
+        "description": "穷尽一生的是对未来的无尽展望。\n2009.11｜高二 物化技",
+        "id": "2048047043600617472",
+        "is_identity_verified": false,
+        "location": "浙江 绍兴",
+        "most_recent_tweet_id": "2115818986269237742",
+        "name": "決明子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048047043600617472/1793164476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113667302482927617/AjGdX7L5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 236,
+          "like_count": 4010,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 687
+        },
+        "url": "",
+        "username": "Ainoz_a148",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2109421675964166184",
+    "created_at": "2026-10-12T08:05:09.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:05:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109555961522479395"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2088296553832439808",
+          "start": 0,
+          "username": "NgshingHow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109555961522479395",
+    "in_reply_to_user_id": "2088296553832439808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109421675964166184",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NgshingHow 我在第二圈诶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2109421664870223872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYr0_gaUAAClFu.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2109421675964166184",
+        "created_at": "2026-10-12T08:05:09.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:05:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109555961522479395"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2088296553832439808",
+              "start": 0,
+              "username": "NgshingHow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109555961522479395",
+        "in_reply_to_user_id": "2088296553832439808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109421675964166184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NgshingHow 我在第二圈诶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109421664870223872"
+          ]
+        },
+        "author_id": "2088296553832439808",
+        "conversation_id": "2109421675964166184",
+        "created_at": "2026-10-11T23:11:33.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:11:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109421675964166184"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zwmOHcfpKj",
+              "end": 42,
+              "expanded_url": "https://x.com/NgshingHow/status/2109421675964166184/photo/1",
+              "media_key": "3_2109421664870223872",
+              "start": 19,
+              "url": "https://t.co/zwmOHcfpKj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109421675964166184",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109421664870223872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 304,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "更新一下我的互动圈\n谢谢大家❤️❤️ https://t.co/zwmOHcfpKj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2109555961522479395",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 40,
+          "like_count": 6109,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 4515
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-14T16:08:32.000Z",
+        "description": "废话说多了还是废话喵❤️(≧∇≦)❤️\n我是来X聊天交朋友的🤓👍\n目前觉得手感舒适的：@caoBit3qc\n@w090333 @yugenXiXi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "caoBit3qc"
+              },
+              {
+                "end": 62,
+                "start": 54,
+                "username": "w090333"
+              },
+              {
+                "end": 73,
+                "start": 63,
+                "username": "yugenXiXi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pasterbox.net/n/6fIwDaHF",
+                "end": 23,
+                "expanded_url": "https://pasterbox.net/n/6fIwDaHF",
+                "start": 0,
+                "url": "https://t.co/eFVg3NB5mJ"
+              }
+            ]
+          }
+        },
+        "id": "2088296553832439808",
+        "is_identity_verified": false,
+        "location": "火星，奧林匹斯山",
+        "most_recent_tweet_id": "2109422922704318930",
+        "name": "我的名字有點繞",
+        "pinned_tweet_id": "2105563421852975518",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088296553832439808/1790897867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106668760161796096/xMGLtbhr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 326,
+          "following_count": 549,
+          "like_count": 4088,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1198
+        },
+        "url": "https://t.co/eFVg3NB5mJ",
+        "username": "NgshingHow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120047385468690432"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120047393639133344",
+    "created_at": "2026-11-10T06:54:21.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T07:54:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120047393639133344"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3eNb16wQ3h",
+          "end": 76,
+          "expanded_url": "https://x.com/lei47076/status/2120047393639133344/photo/1",
+          "media_key": "3_2120047385468690432",
+          "start": 53,
+          "url": "https://t.co/3eNb16wQ3h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120047393639133344",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120047385468690432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "模糊的世界\n虚晃的情节\n憧憬熄灭\n雨下整夜\n我也不能凝聚星辰多一些\n但风凛冽\n握紧你的手\n不怕夜更迭\n… https://t.co/3eNb16wQ3h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2120047385468690432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvr3VXbYAATFbR.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120047385468690432"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120047393639133344",
+        "created_at": "2026-11-10T06:54:21.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:54:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120047393639133344"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3eNb16wQ3h",
+              "end": 76,
+              "expanded_url": "https://x.com/lei47076/status/2120047393639133344/photo/1",
+              "media_key": "3_2120047385468690432",
+              "start": 53,
+              "url": "https://t.co/3eNb16wQ3h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120047393639133344",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120047385468690432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "模糊的世界\n虚晃的情节\n憧憬熄灭\n雨下整夜\n我也不能凝聚星辰多一些\n但风凛冽\n握紧你的手\n不怕夜更迭\n… https://t.co/3eNb16wQ3h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2120047393639133344",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 43,
+          "like_count": 6795,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 5274
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

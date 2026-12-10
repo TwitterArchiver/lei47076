@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2115484326028779815",
+    "created_at": "2026-10-28T17:38:35.000Z",
+    "display_text_range": [
+      39,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T18:38:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115498474921992299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1811384610749874176",
+          "start": 0,
+          "username": "wgddking"
+        },
+        {
+          "end": 26,
+          "id": "1557541453253038080",
+          "start": 10,
+          "username": "KawawaDiana7224"
+        },
+        {
+          "end": 38,
+          "id": "2037575598730584064",
+          "start": 27,
+          "username": "RenChanT_T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115498474921992299",
+    "in_reply_to_user_id": "1811384610749874176",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115484326028779815",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wgddking @KawawaDiana7224 @RenChanT_T 喵？"
+  },
+  "errors": [
+    {
+      "detail": "User is unavailable: [KawawaDiana7224].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "KawawaDiana7224",
+      "resource_type": "user",
+      "title": "Resource Unavailable Error",
+      "type": "https://api.x.com/2/problems/resource-unavailable"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2115484326028779815",
+        "created_at": "2026-10-28T17:38:35.000Z",
+        "display_text_range": [
+          39,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115498474921992299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1811384610749874176",
+              "start": 0,
+              "username": "wgddking"
+            },
+            {
+              "end": 26,
+              "id": "1557541453253038080",
+              "start": 10,
+              "username": "KawawaDiana7224"
+            },
+            {
+              "end": 38,
+              "id": "2037575598730584064",
+              "start": 27,
+              "username": "RenChanT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115498474921992299",
+        "in_reply_to_user_id": "1811384610749874176",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115484326028779815",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wgddking @KawawaDiana7224 @RenChanT_T 喵？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811384610749874176",
+        "conversation_id": "2115484326028779815",
+        "created_at": "2026-10-28T16:42:21.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:42:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115484326028779815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1557541453253038080",
+              "start": 0,
+              "username": "KawawaDiana7224"
+            },
+            {
+              "end": 36,
+              "id": "2037575598730584064",
+              "start": 25,
+              "username": "RenChanT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115484326028779815",
+        "in_reply_to_user_id": "1557541453253038080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 270,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "@KawawaDiana7224 你在群聊内假扮 @RenChanT_T 诓骗群友\n蓝你骂的那些脏话我甚至不能直接放进这里因为太脏了我害怕我的帐号因此冻结\n你对我进行了一下午的诓骗以及你那些恶毒的语句我差点真的把你当成了酥，幸好我没有上你的那些当\n你已经不是普通的神了，我已经无法描述你了\n自以为是并且缺爱的胆小鬼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/休息/睡觉/看视频\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2115498474921992299",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 42,
+          "like_count": 6403,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 4820
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T12:58:52.000Z",
+        "description": "你好啊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "114514.com",
+                "end": 23,
+                "expanded_url": "http://114514.com",
+                "start": 0,
+                "url": "https://t.co/CHVCxAFPQr"
+              }
+            ]
+          }
+        },
+        "id": "1811384610749874176",
+        "is_identity_verified": false,
+        "location": "極東",
+        "most_recent_tweet_id": "2115493119068385735",
+        "name": "wgdd",
+        "pinned_tweet_id": "2105371938600419792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811384610749874176/1780900493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046320430001377280/xPc4v9yE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1435,
+          "following_count": 92,
+          "like_count": 4289,
+          "listed_count": 2,
+          "media_count": 966,
+          "tweet_count": 4214
+        },
+        "url": "https://t.co/CHVCxAFPQr",
+        "username": "wgddking",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T17:01:04.000Z",
+        "description": "\"Liberté, égalité, fraternité\"\n\nSocDem🌹⬅️/🏳️‍🌈🏳️‍⚧️ #LGBTRights/PEACE & LOVE🇺🇳🌍❤️🤝🕊️/Anti-Fascist👊🚫⚡️\n\n聯省自治萬歲",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 52,
+                "tag": "LGBTRights"
+              }
+            ]
+          }
+        },
+        "id": "2037575598730584064",
+        "is_identity_verified": false,
+        "location": "人人友爱的天国",
+        "most_recent_tweet_id": "2115497572840411332",
+        "name": "東洋蓮花酥🇨🇳🇭🇰🇹🇼🏳️‍🌈🏳️‍⚧️🌹⚙️",
+        "pinned_tweet_id": "2103143681306026254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037575598730584064/1787783909",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079425858989912064/VLFzMkJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1154,
+          "following_count": 559,
+          "like_count": 23850,
+          "listed_count": 2,
+          "media_count": 156,
+          "tweet_count": 1988
+        },
+        "url": "",
+        "username": "RenChanT_T",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

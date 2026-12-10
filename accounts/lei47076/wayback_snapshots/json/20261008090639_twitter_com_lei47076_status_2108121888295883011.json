@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2107977619413328274",
+    "created_at": "2026-10-08T09:06:39.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:06:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108121888295883011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2082008059841519616",
+          "start": 0,
+          "username": "butterfly_67676"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108121888295883011",
+    "in_reply_to_user_id": "2082008059841519616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108115057728954404",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@butterfly_67676 喵，下午好呀～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2107977619413328274",
+        "created_at": "2026-10-08T09:06:39.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:06:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108121888295883011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2082008059841519616",
+              "start": 0,
+              "username": "butterfly_67676"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108121888295883011",
+        "in_reply_to_user_id": "2082008059841519616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108115057728954404",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@butterfly_67676 喵，下午好呀～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082008059841519616",
+        "conversation_id": "2107977619413328274",
+        "created_at": "2026-10-08T08:39:31.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:39:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108115057728954404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2020175811878481922",
+              "start": 0,
+              "username": "lei47076"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108115057728954404",
+        "in_reply_to_user_id": "2020175811878481922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107977619413328274",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei47076 事已至此先睡觉吧~"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2108121888295883011",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1785674513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096978732133285888/jXTFU-9P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170,
+          "following_count": 39,
+          "like_count": 5848,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 4266
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T07:42:51.000Z",
+        "description": "「十三声心跳过后，世界归于沉寂」\n（fo你就是要偷偷视奸你了）\n盯....(●.●)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sr.mihoyo.com",
+                "end": 23,
+                "expanded_url": "https://sr.mihoyo.com/",
+                "start": 0,
+                "url": "https://t.co/VMBRb6VhTm"
+              }
+            ]
+          }
+        },
+        "id": "2082008059841519616",
+        "is_identity_verified": false,
+        "location": "永恒之地-翁法罗斯",
+        "most_recent_tweet_id": "2108115057728954404",
+        "name": "楪",
+        "pinned_tweet_id": "2106843613808525785",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082008059841519616/1785484490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083099049293692928/y5_oxyCK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 75,
+          "like_count": 1938,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 362
+        },
+        "url": "https://t.co/VMBRb6VhTm",
+        "username": "butterfly_67676",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

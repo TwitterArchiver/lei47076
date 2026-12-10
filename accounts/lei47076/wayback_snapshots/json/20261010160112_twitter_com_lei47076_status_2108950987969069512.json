@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2108566279774961664"
+      ],
+      "media_source_tweet_id": [
+        "2108566329720774805"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2108950987969069512",
+    "created_at": "2026-10-10T16:01:12.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T17:01:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108950987969069512"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2020175811878481922",
+          "start": 3,
+          "username": "lei47076"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fgepb4ScCi",
+          "end": 99,
+          "expanded_url": "https://x.com/lei47076/status/2108566329720774805/photo/1",
+          "media_key": "16_2108566279774961664",
+          "start": 76,
+          "url": "https://t.co/fgepb4ScCi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108950987969069512",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2108566279774961664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108566329720774805",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lei47076: 「Doctor」们！\n快来领取小兔子阿米娅！\n只需求去评论区的领取处发送「阿米娅，我需要你！」\n阿米娅就会自己去你家的呀！ https://t.co/fgepb4ScCi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 950,
+        "media_key": "16_2108566279774961664",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUMh3BtagAA9-Ab.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUMh3BtagAA9-Ab.mp4"
+          }
+        ],
+        "width": 950
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108566279774961664"
+          ],
+          "media_source_tweet_id": [
+            "2108566329720774805"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2108950987969069512",
+        "created_at": "2026-10-10T16:01:12.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108950987969069512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2020175811878481922",
+              "start": 3,
+              "username": "lei47076"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fgepb4ScCi",
+              "end": 99,
+              "expanded_url": "https://x.com/lei47076/status/2108566329720774805/photo/1",
+              "media_key": "16_2108566279774961664",
+              "start": 76,
+              "url": "https://t.co/fgepb4ScCi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108950987969069512",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2108566279774961664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108566329720774805",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lei47076: 「Doctor」们！\n快来领取小兔子阿米娅！\n只需求去评论区的领取处发送「阿米娅，我需要你！」\n阿米娅就会自己去你家的呀！ https://t.co/fgepb4ScCi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108566279774961664"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2108566329720774805",
+        "created_at": "2026-10-09T14:32:42.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:32:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108566329720774805"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fgepb4ScCi",
+              "end": 85,
+              "expanded_url": "https://x.com/lei47076/status/2108566329720774805/photo/1",
+              "media_key": "16_2108566279774961664",
+              "start": 62,
+              "url": "https://t.co/fgepb4ScCi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108566329720774805",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2108566279774961664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "「Doctor」们！\n快来领取小兔子阿米娅！\n只需求去评论区的领取处发送「阿米娅，我需要你！」\n阿米娅就会自己去你家的呀！ https://t.co/fgepb4ScCi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2108950987969069512",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 40,
+          "like_count": 5984,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 4414
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

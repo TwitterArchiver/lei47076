@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2117911467471114475",
+    "created_at": "2026-11-09T11:41:02.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:41:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119757151061311538"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2115486214434566145",
+          "start": 0,
+          "username": "kiraequal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119757151061311538",
+    "in_reply_to_user_id": "2115486214434566145",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117912318373720262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kiraequal 谢谢呀！\n（贴贴）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-09T11:41:02.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119757151061311538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2115486214434566145",
+              "start": 0,
+              "username": "kiraequal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119757151061311538",
+        "in_reply_to_user_id": "2115486214434566145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117912318373720262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kiraequal 谢谢呀！\n（贴贴）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115486214434566145",
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-04T09:30:20.000Z",
+        "display_text_range": [
+          0,
+          210
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117912318373720262"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117912318373720262",
+        "in_reply_to_user_id": "2115486214434566145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "短时补救措施\n\nA. 卸载两款特权组件\n# 卸载静默录屏与监控服务组件\nadb shell pm uninstall -k --user 0 com.miui.guardprovider\n\n# 卸载运营商与使用时长遥测助手\nadb shell pm uninstall -k --user 0 com.mobiletools.systemhelper\n\n结果验证：运行 adb shell ps -A | grep -E \"guardprovider|systemhelper\"，确认两进程已彻底死亡且不再被 Alarm 唤醒拉起。\n\n由于云控与OTA仍可能自动恢复这些模块，最彻底的方案仍然是换手机或者刷机。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 556,
+          "impression_count": 114412,
+          "like_count": 889,
+          "quote_count": 1,
+          "reply_count": 29,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117911467471114475",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "短时补救措施\n\nA. 卸载两款特权组件\n# 卸载静默录屏与监控服务组件\nadb shell pm uninstall -k --user 0 com.miui.guardprovider\n\n# 卸载运营商与使用时长遥测助手\nadb shell pm uninstall -k --user 0 com.mobiletools.systemhelper\n\n结果验证：运行 adb shell ps -A | grep -E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2119757151061311538",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 42,
+          "like_count": 6750,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 5227
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T16:51:43.000Z",
+        "description": "Kira.",
+        "id": "2115486214434566145",
+        "is_identity_verified": false,
+        "location": "bed",
+        "most_recent_tweet_id": "2119756626794254457",
+        "name": "KiraEqual",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115497925631721472/xHqgzTYs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1360,
+          "following_count": 33,
+          "like_count": 449,
+          "listed_count": 3,
+          "media_count": 14,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "kiraequal",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

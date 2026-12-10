@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2111374076124246092",
+    "created_at": "2026-10-17T10:02:42.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:02:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111397483561529440"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2082975744050003968",
+          "start": 0,
+          "username": "StukdeeGorye"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111397483561529440",
+    "in_reply_to_user_id": "2082975744050003968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111374076124246092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StukdeeGorye 开心就好啦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 230,
+        "media_key": "3_2111374066653577216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0bhu7bwAAKJPv.jpg",
+        "width": 195
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2111374076124246092",
+        "created_at": "2026-10-17T10:02:42.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:02:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111397483561529440"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2082975744050003968",
+              "start": 0,
+              "username": "StukdeeGorye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111397483561529440",
+        "in_reply_to_user_id": "2082975744050003968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111374076124246092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StukdeeGorye 开心就好啦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111374066653577216"
+          ]
+        },
+        "author_id": "2082975744050003968",
+        "conversation_id": "2111374076124246092",
+        "created_at": "2026-10-17T08:29:41.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:29:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111374076124246092"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WDarPgcNGT",
+              "end": 48,
+              "expanded_url": "https://x.com/StukdeeGorye/status/2111374076124246092/photo/1",
+              "media_key": "3_2111374066653577216",
+              "start": 25,
+              "url": "https://t.co/WDarPgcNGT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111374076124246092",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111374066653577216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 185,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "手机真好玩，我居然玩了一天！！！╭(°A°`)╮ https://t.co/WDarPgcNGT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 133,
+                "start": 124,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2111397483561529440",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 41,
+          "like_count": 6205,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 4623
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T23:46:45.000Z",
+        "description": "hello呀各位，我是小克❤️，喜欢研究各种稀奇古怪的东西(((o(*ﾟ▽ﾟ*)o)))\n喜欢游戏制作，最喜欢的游戏是minecraft！偶尔研究古籍（最近没有空余时间了……\n是特仑苏 🥛 和明治巧克力 🍫（特浓牛奶味最好吃）的忠实粉丝， 也是坚定的猫派 —— 猫咪快点统治世界吧！！！\n欢迎互fo、聊天私信Oᴗoಣ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "stukdee.is-a.dev",
+                "end": 23,
+                "expanded_url": "https://stukdee.is-a.dev",
+                "start": 0,
+                "url": "https://t.co/Rtb8Ao7X5L"
+              }
+            ]
+          }
+        },
+        "id": "2082975744050003968",
+        "is_identity_verified": false,
+        "location": "喵星球",
+        "most_recent_tweet_id": "2111396214805770535",
+        "name": "Stukdee Gorye",
+        "pinned_tweet_id": "2088913158211866746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082975744050003968/1787444241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082976349258756096/OMOfV4IQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 1022,
+          "like_count": 5988,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 2085
+        },
+        "url": "https://t.co/Rtb8Ao7X5L",
+        "username": "StukdeeGorye",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

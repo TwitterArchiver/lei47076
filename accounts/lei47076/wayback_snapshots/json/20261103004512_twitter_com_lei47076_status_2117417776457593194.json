@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117417760640872448",
+        "3_2117417768584925184"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117417776457593194",
+    "created_at": "2026-11-03T00:45:12.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T01:45:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117417776457593194"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "52 个生活场景，测出你更常运转的那一套「主义操作系统」。",
+          "display_url": "soullight.vip/tests/ZYCS/ind…",
+          "end": 23,
+          "expanded_url": "https://soullight.vip/tests/ZYCS/index.html?_wv=1&qq_aio_chat_type=2#r=1213001231122100001030022233010202033132313022130012",
+          "start": 0,
+          "status": 200,
+          "title": "主义罗盘 · 你属于哪种主义",
+          "unwound_url": "https://soullight.vip/tests/ZYCS/index.html?_wv=1&qq_aio_chat_type=2#r=1213001231122100001030022233010202033132313022130012",
+          "url": "https://t.co/jjXoqIyVwv"
+        },
+        {
+          "display_url": "pic.x.com/PRIi6EE2r6",
+          "end": 47,
+          "expanded_url": "https://x.com/lei47076/status/2117417776457593194/photo/1",
+          "media_key": "3_2117417760640872448",
+          "start": 24,
+          "url": "https://t.co/PRIi6EE2r6"
+        },
+        {
+          "display_url": "pic.x.com/PRIi6EE2r6",
+          "end": 47,
+          "expanded_url": "https://x.com/lei47076/status/2117417776457593194/photo/1",
+          "media_key": "3_2117417768584925184",
+          "start": 24,
+          "url": "https://t.co/PRIi6EE2r6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117417776457593194",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117417760640872448"
+      },
+      {
+        "media_key": "3_2117417768584925184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/jjXoqIyVwv https://t.co/PRIi6EE2r6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2117417760640872448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKUPBgaMAA9Ccf.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2117417768584925184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKUPfGa0AATpxn.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117417760640872448",
+            "3_2117417768584925184"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117417776457593194",
+        "created_at": "2026-11-03T00:45:12.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T01:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117417776457593194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "52 个生活场景，测出你更常运转的那一套「主义操作系统」。",
+              "display_url": "soullight.vip/tests/ZYCS/ind…",
+              "end": 23,
+              "expanded_url": "https://soullight.vip/tests/ZYCS/index.html?_wv=1&qq_aio_chat_type=2#r=1213001231122100001030022233010202033132313022130012",
+              "start": 0,
+              "status": 200,
+              "title": "主义罗盘 · 你属于哪种主义",
+              "unwound_url": "https://soullight.vip/tests/ZYCS/index.html?_wv=1&qq_aio_chat_type=2#r=1213001231122100001030022233010202033132313022130012",
+              "url": "https://t.co/jjXoqIyVwv"
+            },
+            {
+              "display_url": "pic.x.com/PRIi6EE2r6",
+              "end": 47,
+              "expanded_url": "https://x.com/lei47076/status/2117417776457593194/photo/1",
+              "media_key": "3_2117417760640872448",
+              "start": 24,
+              "url": "https://t.co/PRIi6EE2r6"
+            },
+            {
+              "display_url": "pic.x.com/PRIi6EE2r6",
+              "end": 47,
+              "expanded_url": "https://x.com/lei47076/status/2117417776457593194/photo/1",
+              "media_key": "3_2117417768584925184",
+              "start": 24,
+              "url": "https://t.co/PRIi6EE2r6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117417776457593194",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117417760640872448"
+          },
+          {
+            "media_key": "3_2117417768584925184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/jjXoqIyVwv https://t.co/PRIi6EE2r6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2117417776457593194",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 41,
+          "like_count": 6533,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 4983
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

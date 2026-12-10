@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2117959791767347634",
+    "created_at": "2026-11-09T11:20:57.000Z",
+    "display_text_range": [
+      31,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:20:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119752097801363529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1696818325832261632",
+          "start": 0,
+          "username": "Yuuko_kitsune"
+        },
+        {
+          "end": 30,
+          "id": "1781619920981446656",
+          "start": 15,
+          "username": "God_is_Scorpio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119752097801363529",
+    "in_reply_to_user_id": "1696818325832261632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117959791767347634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuuko_kitsune @God_is_Scorpio 诶…\n（抱紧）（拍拍）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2736,
+        "media_key": "3_2117959774801424384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSBMZma8AAHQDj.jpg",
+        "width": 3648
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2117959791767347634",
+        "created_at": "2026-11-09T11:20:57.000Z",
+        "display_text_range": [
+          31,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:20:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119752097801363529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1696818325832261632",
+              "start": 0,
+              "username": "Yuuko_kitsune"
+            },
+            {
+              "end": 30,
+              "id": "1781619920981446656",
+              "start": 15,
+              "username": "God_is_Scorpio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119752097801363529",
+        "in_reply_to_user_id": "1696818325832261632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117959791767347634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuuko_kitsune @God_is_Scorpio 诶…\n（抱紧）（拍拍）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117959774801424384"
+          ]
+        },
+        "author_id": "1696818325832261632",
+        "conversation_id": "2117959791767347634",
+        "created_at": "2026-11-04T12:38:58.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117959791767347634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1781619920981446656",
+              "start": 9,
+              "username": "God_is_Scorpio"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AfM5IwZlmi",
+              "end": 121,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2117959791767347634/photo/1",
+              "media_key": "3_2117959774801424384",
+              "start": 98,
+              "url": "https://t.co/AfM5IwZlmi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117959791767347634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117959774801424384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 11363,
+          "like_count": 248,
+          "quote_count": 3,
+          "reply_count": 60,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "讣告：\n我的挚友，@God_is_Scorpio，于今日凌晨去世，死因是安眠药过量，暂不清楚是意外还是自杀。\nlucky，你还欠我一个抱抱呢……我们会在虚无的彼岸重聚吗？\n狐狸不想再失去任何人了 https://t.co/AfM5IwZlmi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067\n\n天生我材没有用，千金散尽回不来。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2119752097801363529",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 42,
+          "like_count": 6746,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 5222
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-30T09:33:23.000Z",
+        "description": "⚠️自傷行為⚠️/潜伏于这人世间的狐狸/复学中/MtX🏳️‍⚧️小证含糖HRT:2024.10.25/战地薯条/狐狸是神明大人派遣到人间的使者，所以狐狸是天使哦！难受的时候、痛苦的时候，来找狐狸吧。不设门槛",
+        "id": "1696818325832261632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119726662359412792",
+        "name": "有狐ハチ",
+        "pinned_tweet_id": "1804614998674846113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696818325832261632/1693389119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989377535579471872/0BhaEpqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2412,
+          "following_count": 810,
+          "like_count": 3440,
+          "listed_count": 7,
+          "media_count": 163,
+          "tweet_count": 609
+        },
+        "url": "",
+        "username": "Yuuko_kitsune",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T09:44:38.000Z",
+        "description": "MTF/HRT-2024.11.3/重抑重焦/大二/家长党/持大证含糖/萝卜系大药娘/我的世界&崩铁&明日方舟&战舰世界/喜欢抱抱贴贴/我爱你们/我永远怀念我的恋人/亡妻雾离https://t.co/lj60pPVE8A",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/Fo_get_me_not",
+                "end": 110,
+                "expanded_url": "http://x.com/Fo_get_me_not",
+                "start": 87,
+                "url": "https://t.co/lj60pPVE8A"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/LuckyCosine7042",
+                "end": 23,
+                "expanded_url": "http://t.me/LuckyCosine7042",
+                "start": 0,
+                "url": "https://t.co/Uewiw3Jq9L"
+              }
+            ]
+          }
+        },
+        "id": "1781619920981446656",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2117589509785403663",
+        "name": "LuckyCosine7042🍥",
+        "pinned_tweet_id": "2061849511409148265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781619920981446656/1730094985",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1858692102726754304/bOZ-xkwd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 228,
+          "following_count": 126,
+          "like_count": 1309,
+          "listed_count": 4,
+          "media_count": 53,
+          "tweet_count": 218
+        },
+        "url": "https://t.co/Uewiw3Jq9L",
+        "username": "God_is_Scorpio",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

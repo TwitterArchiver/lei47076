@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2119415070287622251",
+    "created_at": "2026-11-09T12:41:52.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T13:41:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119772461126549679"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2118563723103334401",
+          "start": 0,
+          "username": "AmekuraNina_mtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119772461126549679",
+    "in_reply_to_user_id": "2118563723103334401",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119415070287622251",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmekuraNina_mtf 抱抱你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2119415049718755329",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmswjIacAE9Le6.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2119415070287622251",
+        "created_at": "2026-11-09T12:41:52.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T13:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119772461126549679"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2118563723103334401",
+              "start": 0,
+              "username": "AmekuraNina_mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119772461126549679",
+        "in_reply_to_user_id": "2118563723103334401",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119415070287622251",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmekuraNina_mtf 抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119415049718755329"
+          ]
+        },
+        "author_id": "2118563723103334401",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2119415070287622251",
+        "created_at": "2026-11-08T13:01:44.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:01:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119415070287622251"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hKYy6rB2uv",
+              "end": 108,
+              "expanded_url": "https://x.com/AmekuraNina_mtf/status/2119415070287622251/photo/1",
+              "media_key": "3_2119415049718755329",
+              "start": 85,
+              "url": "https://t.co/hKYy6rB2uv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119415070287622251",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119415049718755329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1137,
+          "like_count": 72,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "仁奈今晚的晚餐是仁奈最爱吃的烤馒头片！仁奈今晚饭后就会去给朋友们烧寄语，仁奈买了白酒作为助燃剂，应该能在这冰天雪地里烧的旺一点…\n愿星火能带走苦痛，将大家的祝福带到彼岸 https://t.co/hKYy6rB2uv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2119772461126549679",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 42,
+          "like_count": 6757,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 5238
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-06T04:40:50.000Z",
+        "description": "你好喵，这里是仁奈@AmekuraNina的备用账号\n如果仁奈的主号出问题就会启用这个账号，建议大家提前关注仁奈的备用账号以防万一哦\n希望可以寻回前世互fo，仁奈的梦想是能被温柔以待\n\n注：因为是小号所以所有fo都会回的，快来和仁奈互fo吧喵！\n\n“人类早已飞向星海，却仍未曾踏足意识所在”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "AmekuraNina"
+              }
+            ]
+          }
+        },
+        "id": "2118563723103334401",
+        "is_identity_verified": false,
+        "location": "中国大连",
+        "most_recent_tweet_id": "2119731406234583423",
+        "name": "仁奈nina🍥🏳️‍⚧️(二代目)前世互fo寻回中",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118563723103334401/1793940226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118564316412837888/hfSOHy07_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 416,
+          "following_count": 470,
+          "like_count": 571,
+          "listed_count": 1,
+          "media_count": 23,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "AmekuraNina_mtf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

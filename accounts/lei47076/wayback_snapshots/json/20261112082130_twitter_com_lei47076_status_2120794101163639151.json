@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120493838594896116",
+    "created_at": "2026-11-12T08:21:30.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:21:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120794101163639151"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1696818325832261632",
+          "start": 0,
+          "username": "Yuuko_kitsune"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120794101163639151",
+    "in_reply_to_user_id": "1696818325832261632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120493838594896116",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuuko_kitsune 好看诶～\n拍拍你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2120493815299821568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2B4-Fb0AAesTx.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120493838594896116",
+        "created_at": "2026-11-12T08:21:30.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:21:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120794101163639151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1696818325832261632",
+              "start": 0,
+              "username": "Yuuko_kitsune"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120794101163639151",
+        "in_reply_to_user_id": "1696818325832261632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120493838594896116",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuuko_kitsune 好看诶～\n拍拍你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120493815299821568"
+          ]
+        },
+        "author_id": "1696818325832261632",
+        "conversation_id": "2120493838594896116",
+        "created_at": "2026-11-11T12:28:22.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:28:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120493838594896116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yuuko_kitsune/…",
+              "end": 23,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2116518565604139325?a=NPrkencO7jrKjM5HRLc&s=19",
+              "start": 0,
+              "url": "https://t.co/UYecb7er6X"
+            },
+            {
+              "display_url": "pic.x.com/YCakzsQSNx",
+              "end": 76,
+              "expanded_url": "https://x.com/Yuuko_kitsune/status/2120493838594896116/photo/1",
+              "media_key": "3_2120493815299821568",
+              "start": 53,
+              "url": "https://t.co/YCakzsQSNx"
+            },
+            {
+              "display_url": "x.com/Yuuko_kitsune/…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/Yuuko_kitsune/status/2120484333974900745",
+              "start": 77,
+              "url": "https://t.co/3hKTbb3e66"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120493838594896116",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120493815299821568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 332,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120484333974900745",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/UYecb7er6X\n这是狐狸的冬季常服哦！很合理吧！\n（拍得好随意！呜……） https://t.co/YCakzsQSNx https://t.co/3hKTbb3e66"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n❤️：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2120794101163639151",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 228,
+          "following_count": 44,
+          "like_count": 6898,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 5399
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-30T09:33:23.000Z",
+        "description": "⚠️自傷行為⚠️/潜伏于这人世间的狐狸/复学中/MtX🏳️‍⚧️小证含糖HRT:2024.10.25/战地薯条/狐狸是神明大人派遣到人间的使者，所以狐狸是天使哦！难受的时候、痛苦的时候，来找狐狸吧。不设门槛",
+        "id": "1696818325832261632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120575991701778927",
+        "name": "有狐ハチ",
+        "pinned_tweet_id": "1804614998674846113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696818325832261632/1693389119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989377535579471872/0BhaEpqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2424,
+          "following_count": 817,
+          "like_count": 3594,
+          "listed_count": 7,
+          "media_count": 168,
+          "tweet_count": 636
+        },
+        "url": "",
+        "username": "Yuuko_kitsune",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

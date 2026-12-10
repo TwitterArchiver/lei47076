@@ -1,0 +1,194 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2121250891638677504"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2121250918494876036",
+    "created_at": "2026-11-13T14:36:44.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T15:36:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121250918494876036"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3T2liFPmPY",
+          "end": 56,
+          "expanded_url": "https://x.com/lei47076/status/2121250918494876036/photo/1",
+          "media_key": "16_2121250891638677504",
+          "start": 33,
+          "url": "https://t.co/3T2liFPmPY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121250918494876036",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2121250891638677504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "检测到怀玉篇，战也不论了，cp党也不争了，所有人开始忆苦夏😭😭😭 https://t.co/3T2liFPmPY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "16_2121250891638677504",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXAycnOaoAASkXi.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXAycnOaoAASkXi.mp4"
+          }
+        ],
+        "width": 516
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121250891638677504"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2121250918494876036",
+        "created_at": "2026-11-13T14:36:44.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:36:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121250918494876036"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3T2liFPmPY",
+              "end": 56,
+              "expanded_url": "https://x.com/lei47076/status/2121250918494876036/photo/1",
+              "media_key": "16_2121250891638677504",
+              "start": 33,
+              "url": "https://t.co/3T2liFPmPY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121250918494876036",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2121250891638677504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "检测到怀玉篇，战也不论了，cp党也不争了，所有人开始忆苦夏😭😭😭 https://t.co/3T2liFPmPY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/喝茶/吃糕点/看小说\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n❤️：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2121250922647224357",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 44,
+          "like_count": 7052,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 5541
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

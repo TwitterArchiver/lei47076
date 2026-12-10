@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2113788865668689936",
+    "created_at": "2026-10-24T13:20:46.000Z",
+    "display_text_range": [
+      28,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T14:20:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113984041309614275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2082975744050003968",
+          "start": 0,
+          "username": "StukdeeGorye"
+        },
+        {
+          "end": 27,
+          "id": "1825253831808278528",
+          "start": 14,
+          "username": "XiaTMzomeYig"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113984041309614275",
+    "in_reply_to_user_id": "2082975744050003968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113788865668689936",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StukdeeGorye @XiaTMzomeYig 玩得开心就好啦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 784,
+        "media_key": "3_2113788854046281728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVWvw2-b0AAlMKo.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2113788865668689936",
+        "created_at": "2026-10-24T13:20:46.000Z",
+        "display_text_range": [
+          28,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T14:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113984041309614275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2082975744050003968",
+              "start": 0,
+              "username": "StukdeeGorye"
+            },
+            {
+              "end": 27,
+              "id": "1825253831808278528",
+              "start": 14,
+              "username": "XiaTMzomeYig"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113984041309614275",
+        "in_reply_to_user_id": "2082975744050003968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113788865668689936",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StukdeeGorye @XiaTMzomeYig 玩得开心就好啦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113788854046281728"
+          ]
+        },
+        "author_id": "2082975744050003968",
+        "conversation_id": "2113788865668689936",
+        "created_at": "2026-10-24T00:25:12.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T01:25:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113788865668689936"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1825253831808278528",
+              "start": 1,
+              "username": "XiaTMzomeYig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2yeghZr3pd",
+              "end": 59,
+              "expanded_url": "https://x.com/StukdeeGorye/status/2113788865668689936/photo/1",
+              "media_key": "3_2113788854046281728",
+              "start": 36,
+              "url": "https://t.co/2yeghZr3pd"
+            },
+            {
+              "display_url": "x.com/xiatmzomeyig/s…",
+              "end": 83,
+              "expanded_url": "https://twitter.com/xiatmzomeyig/status/2113670025488027959",
+              "start": 60,
+              "url": "https://t.co/7GCPvtRn7d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113788865668689936",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113788854046281728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 371,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113670025488027959",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "和@XiaTMzomeYig 与ta的好朋友们一起玩啦！o(≧v≦)o https://t.co/2yeghZr3pd https://t.co/7GCPvtRn7d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 133,
+                "start": 124,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2113984041309614275",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 41,
+          "like_count": 6334,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 4747
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T23:46:45.000Z",
+        "description": "hello呀各位，我是小克❤️，喜欢研究各种稀奇古怪的东西(((o(*ﾟ▽ﾟ*)o)))\n喜欢游戏制作，最喜欢的游戏是minecraft！偶尔研究古籍（最近没有空余时间了……\n是特仑苏 🥛 和明治巧克力 🍫（特浓牛奶味最好吃）的忠实粉丝， 也是坚定的猫派 —— 猫咪快点统治世界吧！！！\n欢迎互fo、聊天私信Oᴗoಣ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "stukdee.is-a.dev",
+                "end": 23,
+                "expanded_url": "https://stukdee.is-a.dev",
+                "start": 0,
+                "url": "https://t.co/Rtb8Ao7X5L"
+              }
+            ]
+          }
+        },
+        "id": "2082975744050003968",
+        "is_identity_verified": false,
+        "location": "喵星球",
+        "most_recent_tweet_id": "2113983876431519749",
+        "name": "Stukdee Gorye",
+        "pinned_tweet_id": "2088913158211866746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082975744050003968/1787444241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082976349258756096/OMOfV4IQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 921,
+          "following_count": 1341,
+          "like_count": 6603,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 2202
+        },
+        "url": "https://t.co/Rtb8Ao7X5L",
+        "username": "StukdeeGorye",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-18T19:30:26.000Z",
+        "description": "中国🇨🇳00后技术宅一枚会自学一些技术，喜欢摄影和动漫还有游戏，（可以匿名提问  https://t.co/BF7GYUzHcr）平时交友相处没有那么多规矩。爱记录日常和技术分享和有趣的东西。欢迎来聊天（原岗位国家特级工程桥梁测绘）XP什么样都有\n英語・日本語でのコミュニケーションに対応",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/1379456258",
+                "end": 64,
+                "expanded_url": "https://ngl.link/1379456258",
+                "start": 41,
+                "url": "https://t.co/BF7GYUzHcr"
+              }
+            ]
+          }
+        },
+        "id": "1825253831808278528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2113918747467755695",
+        "name": "小白不白",
+        "pinned_tweet_id": "2103832396290535747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1825253831808278528/1792681590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100898032648704000/6UbZBAt7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 96,
+          "like_count": 1684,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 338
+        },
+        "url": "",
+        "username": "XiaTMzomeYig",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

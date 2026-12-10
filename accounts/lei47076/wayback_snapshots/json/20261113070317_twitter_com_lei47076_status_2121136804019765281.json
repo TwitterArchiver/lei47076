@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120875281825316902",
+    "created_at": "2026-11-13T07:03:17.000Z",
+    "display_text_range": [
+      31,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:03:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121136804019765281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1713161866053292032",
+          "start": 0,
+          "username": "pater1832861"
+        },
+        {
+          "end": 30,
+          "id": "1841851686169804801",
+          "start": 14,
+          "username": "koishi_20090226"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121136804019765281",
+    "in_reply_to_user_id": "1713161866053292032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120875281825316902",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pater1832861 @koishi_20090226 你好呀～\n（揉揉揉揉）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120875281825316902",
+        "created_at": "2026-11-13T07:03:17.000Z",
+        "display_text_range": [
+          31,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:03:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121136804019765281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1713161866053292032",
+              "start": 0,
+              "username": "pater1832861"
+            },
+            {
+              "end": 30,
+              "id": "1841851686169804801",
+              "start": 14,
+              "username": "koishi_20090226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121136804019765281",
+        "in_reply_to_user_id": "1713161866053292032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120875281825316902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pater1832861 @koishi_20090226 你好呀～\n（揉揉揉揉）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1713161866053292032",
+        "conversation_id": "2120875281825316902",
+        "created_at": "2026-11-12T13:44:05.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:44:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120875281825316902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 103,
+              "id": "1841851686169804801",
+              "start": 87,
+              "username": "koishi_20090226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120875281825316902",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 594,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "自介条：\n药娘|ADHD|🍥|🔻🔺|摄影\n小证？含糖 大连人\nE舞成名|舞萌|jubeat|Magic\n说话有时不过脑子\n比较反跨的中式家庭\n小号(废弃) ----&gt; @koishi_20090226 \n可以叫我三叶\n现金流严格被家长管制中\n有时候当垃圾桶用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/喝茶/吃糕点/看小说\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n❤️：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2121136804019765281",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 44,
+          "like_count": 7028,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 5519
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-14T11:56:43.000Z",
+        "description": "自分にとって、価値のあるもの...かな。\n胃が痛い、けど平気。",
+        "id": "1713161866053292032",
+        "is_identity_verified": false,
+        "location": "Chuo-ku, Tokyo",
+        "most_recent_tweet_id": "2121134029995151863",
+        "name": "三葉 惣助(probably)🍥",
+        "pinned_tweet_id": "2120875281825316902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1713161866053292032/1791024167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099018691228864512/SzLTv6aP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 660,
+          "following_count": 2155,
+          "like_count": 18587,
+          "listed_count": 0,
+          "media_count": 468,
+          "tweet_count": 1817
+        },
+        "url": "",
+        "username": "pater1832861",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-03T14:44:18.000Z",
+        "description": "大号 @pater1832861 |药娘|adhd|原生家庭|蒙裔大连人|E舞成名|舞萌|\n“Was nothing real?” \n“You were real. That's what made you so good to watch.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 3,
+                "username": "pater1832861"
+              }
+            ]
+          }
+        },
+        "id": "1841851686169804801",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108906254324441208",
+        "name": "Koishi🍥",
+        "pinned_tweet_id": "2079452732696785080",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841851686169804801/1778591410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054187372141817856/OkHkQWRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 672,
+          "like_count": 3266,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 280
+        },
+        "url": "",
+        "username": "koishi_20090226",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

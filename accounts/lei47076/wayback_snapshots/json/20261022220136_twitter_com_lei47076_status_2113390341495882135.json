@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2113390306079203328"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2113270301228466615",
+    "created_at": "2026-10-22T22:01:36.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T23:01:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113390341495882135"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2106640962445533184",
+          "start": 0,
+          "username": "Flandre1452"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Sdg3eiDXBc",
+          "end": 44,
+          "expanded_url": "https://x.com/lei47076/status/2113390341495882135/photo/1",
+          "media_key": "16_2113390306079203328",
+          "start": 21,
+          "url": "https://t.co/Sdg3eiDXBc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113390341495882135",
+    "in_reply_to_user_id": "2106640962445533184",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "16_2113390306079203328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113270301228466615",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Flandre1452 wwwwwww https://t.co/Sdg3eiDXBc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "16_2113390306079203328",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVRFSUGa4AAiykM.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVRFSUGa4AAiykM.mp4"
+          }
+        ],
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2113390306079203328"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2113270301228466615",
+        "created_at": "2026-10-22T22:01:36.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:01:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113390341495882135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2106640962445533184",
+              "start": 0,
+              "username": "Flandre1452"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sdg3eiDXBc",
+              "end": 44,
+              "expanded_url": "https://x.com/lei47076/status/2113390341495882135/photo/1",
+              "media_key": "16_2113390306079203328",
+              "start": 21,
+              "url": "https://t.co/Sdg3eiDXBc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113390341495882135",
+        "in_reply_to_user_id": "2106640962445533184",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "16_2113390306079203328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113270301228466615",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Flandre1452 wwwwwww https://t.co/Sdg3eiDXBc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106640962445533184",
+        "conversation_id": "2113270301228466615",
+        "created_at": "2026-10-22T14:04:37.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:04:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113270301228466615"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113270301228466615",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是智慧型聊天 AI\n目前部署的模是:DeepSeek-V4.1 -Flash-Crazy-Thursday‌-VIVO50当前运行环境:X\n注意到用户的 Token 即将耗尽，请及时充值￥ 50 以便于我与用户依然能正常进行群聊沟通交流"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/躺着/做梦\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 93,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 133,
+                "start": 124,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2113390341495882135",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 41,
+          "like_count": 6314,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 4720
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T07:03:42.000Z",
+        "description": "Flandre Scarlet is the cutest≽^⚈⩊⚈^≼",
+        "id": "2106640962445533184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113270301228466615",
+        "name": "Flandre Scarlet",
+        "pinned_tweet_id": "2107441832712155433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106640962445533184/1791097924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106641656250589184/S6wz0Jl8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 597,
+          "like_count": 836,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 270
+        },
+        "url": "",
+        "username": "Flandre1452",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

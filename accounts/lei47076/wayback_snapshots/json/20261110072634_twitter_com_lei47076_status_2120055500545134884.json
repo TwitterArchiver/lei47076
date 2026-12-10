@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2120055485898649600"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2120055500545134884",
+    "created_at": "2026-11-10T07:26:34.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T08:26:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120055500545134884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 97,
+          "id": "2020175811878481922",
+          "start": 88,
+          "username": "lei47076"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/a2ByFFKAxz",
+          "end": 149,
+          "expanded_url": "https://x.com/lei47076/status/2120055500545134884/photo/1",
+          "media_key": "16_2120055485898649600",
+          "start": 126,
+          "url": "https://t.co/a2ByFFKAxz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120055500545134884",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2120055485898649600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "200fo抽奖！\n\n5元红包一份\n3元红包两份\n1元红包五份\npdd神秘雷霆便宜礼物两份\n\n一共10人！\n\n奖品不好，还请见谅，小芙兰还是个穷学生没办法捏…\n\n参与方式：\n关注@lei47076\n然后评论就可以抽奖捏！\n\n开奖时间为11.11晚上哦。 https://t.co/a2ByFFKAxz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 850,
+        "media_key": "16_2120055485898649600",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWvzO10bcAARwKU.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWvzO10bcAARwKU.mp4"
+          }
+        ],
+        "width": 850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120055485898649600"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2120055500545134884",
+        "created_at": "2026-11-10T07:26:34.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T08:26:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120055500545134884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 97,
+              "id": "2020175811878481922",
+              "start": 88,
+              "username": "lei47076"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a2ByFFKAxz",
+              "end": 149,
+              "expanded_url": "https://x.com/lei47076/status/2120055500545134884/photo/1",
+              "media_key": "16_2120055485898649600",
+              "start": 126,
+              "url": "https://t.co/a2ByFFKAxz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120055500545134884",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2120055485898649600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "200fo抽奖！\n\n5元红包一份\n3元红包两份\n1元红包五份\npdd神秘雷霆便宜礼物两份\n\n一共10人！\n\n奖品不好，还请见谅，小芙兰还是个穷学生没办法捏…\n\n参与方式：\n关注@lei47076\n然后评论就可以抽奖捏！\n\n开奖时间为11.11晚上哦。 https://t.co/a2ByFFKAxz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/休息/睡觉/看视频/看网文\n欢迎大家来找我玩呀！\n目前在仙桃上学捏\n\n姐姐：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei4707632080",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lei4707632080",
+                "start": 0,
+                "url": "https://t.co/R3PZYWRaM7"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2120055500545134884",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 43,
+          "like_count": 6795,
+          "listed_count": 0,
+          "media_count": 172,
+          "tweet_count": 5277
+        },
+        "url": "https://t.co/R3PZYWRaM7",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

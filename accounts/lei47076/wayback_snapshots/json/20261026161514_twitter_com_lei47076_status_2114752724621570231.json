@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2114752709651992576"
+      ]
+    },
+    "author_id": "2020175811878481922",
+    "conversation_id": "2114690659265446333",
+    "created_at": "2026-10-26T16:15:14.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T17:15:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114752724621570231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048047043600617472",
+          "start": 0,
+          "username": "Ainoz_a148"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O5uWLplg6x",
+          "end": 42,
+          "expanded_url": "https://x.com/lei47076/status/2114752724621570231/photo/1",
+          "media_key": "16_2114752709651992576",
+          "start": 19,
+          "url": "https://t.co/O5uWLplg6x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114752724621570231",
+    "in_reply_to_user_id": "2048047043600617472",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2114752709651992576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114690659265446333",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ainoz_a148 我们是朋友！ https://t.co/O5uWLplg6x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "16_2114752709651992576",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVkcYo6aEAAcYhO.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVkcYo6aEAAcYhO.mp4"
+          }
+        ],
+        "width": 1020
+      },
+      {
+        "height": 541,
+        "media_key": "3_2114690651967442944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjj8aBb0AA7cZt.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2114752709651992576"
+          ]
+        },
+        "author_id": "2020175811878481922",
+        "conversation_id": "2114690659265446333",
+        "created_at": "2026-10-26T16:15:14.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:15:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114752724621570231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048047043600617472",
+              "start": 0,
+              "username": "Ainoz_a148"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O5uWLplg6x",
+              "end": 42,
+              "expanded_url": "https://x.com/lei47076/status/2114752724621570231/photo/1",
+              "media_key": "16_2114752709651992576",
+              "start": 19,
+              "url": "https://t.co/O5uWLplg6x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114752724621570231",
+        "in_reply_to_user_id": "2048047043600617472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2114752709651992576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114690659265446333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ainoz_a148 我们是朋友！ https://t.co/O5uWLplg6x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114690651967442944"
+          ]
+        },
+        "author_id": "2048047043600617472",
+        "conversation_id": "2114690659265446333",
+        "created_at": "2026-10-26T12:08:36.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:08:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114690659265446333"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iD7KDOZPFT",
+              "end": 35,
+              "expanded_url": "https://x.com/Ainoz_a148/status/2114690659265446333/photo/1",
+              "media_key": "3_2114690651967442944",
+              "start": 12,
+              "url": "https://t.co/iD7KDOZPFT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114690659265446333",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114690651967442944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "希望和大家做朋友的了。 https://t.co/iD7KDOZPFT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "你好呀，叫我为芙兰就好哦！是个还算柔和的人 \nArchLinux用户，不过只会用）\n火影暗部皇帝ww\n喜欢听歌/玩火影/休息/睡觉/看视频\n欢迎大家来找我玩呀！\n\nHeart's Desire：@lionyx0mgw\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 97,
+                "username": "lionyx0mgw"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2114752724621570231",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 41,
+          "like_count": 6364,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 4779
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T14:32:14.000Z",
+        "description": "「奋六世之余烈」\n2009.11｜漢｜高二文科｜政冷淡｜诗·词·文·赋\n穷尽一生的是向未来的无尽展望",
+        "id": "2048047043600617472",
+        "is_identity_verified": false,
+        "location": "绍兴",
+        "most_recent_tweet_id": "2114711779607748649",
+        "name": "決明子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048047043600617472/1777681724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113667302482927617/AjGdX7L5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 221,
+          "like_count": 3502,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 620
+        },
+        "url": "",
+        "username": "Ainoz_a148",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

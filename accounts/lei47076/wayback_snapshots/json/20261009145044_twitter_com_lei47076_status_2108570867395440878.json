@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2020175811878481922",
+    "conversation_id": "2108535585338241268",
+    "created_at": "2026-10-09T14:50:44.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:50:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108570867395440878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "763019006",
+          "start": 0,
+          "username": "cinthiafabiolar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108570867395440878",
+    "in_reply_to_user_id": "763019006",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108535585338241268",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cinthiafabiolar 抱抱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2020175811878481922",
+        "conversation_id": "2108535585338241268",
+        "created_at": "2026-10-09T14:50:44.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:50:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108570867395440878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "763019006",
+              "start": 0,
+              "username": "cinthiafabiolar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108570867395440878",
+        "in_reply_to_user_id": "763019006",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108535585338241268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cinthiafabiolar 抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "763019006",
+        "conversation_id": "2108535585338241268",
+        "created_at": "2026-10-09T12:30:32.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:30:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108535585338241268"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108535585338241268",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想进入到眼前一片黑暗，什么都感觉不到也什么都不会思考，什么都无法干扰也什么都无所谓的状态，原因可能只是想死这种话说不出口"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:40:35.000Z",
+        "description": "耳机里是当下的心情，脑子里是没停过的问题。\n对世界保持善意，也允许自己偶尔下暴雨。\n好的坏的，都记在这里。\n\nKindred Spirit:  @AKARIsys\nThe Unsettled Mind：@lei47067",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 72,
+                "username": "AKARIsys"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "lei47067"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lei47076",
+                "end": 23,
+                "expanded_url": "http://ngl.link/lei47076",
+                "start": 0,
+                "url": "https://t.co/8k3WDVm5WG"
+              }
+            ]
+          }
+        },
+        "id": "2020175811878481922",
+        "is_identity_verified": false,
+        "location": "红魔馆-地下室",
+        "most_recent_tweet_id": "2108570867395440878",
+        "name": "『芙兰朵露·斯卡雷特』",
+        "pinned_tweet_id": "2100224104570016143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020175811878481922/1791555196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108200842130276352/89P2mqDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 40,
+          "like_count": 5931,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 4373
+        },
+        "url": "https://t.co/8k3WDVm5WG",
+        "username": "lei47076",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-17T04:54:07.000Z",
+        "description": "这里是雪梨哦~ 喜欢oc创作/文学/特摄/游戏王/咒术回战/魔裁/魂类游戏/JRPG/日轻/神秘学，喜欢发碎碎念，负能量爆棚，会一点小编程，互fo必回，希望能被人发现(⑅˃◡˂⑅)\n如果愿意和雪梨说话的话，雪梨什么都会做的 o(╥﹏╥)o",
+        "id": "763019006",
+        "is_identity_verified": false,
+        "location": "465亿光年外",
+        "most_recent_tweet_id": "2108535585338241268",
+        "name": "月代雪梨🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/763019006/1788105589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094090222661431296/7XvmPxus_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 330,
+          "like_count": 688,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 628
+        },
+        "url": "",
+        "username": "cinthiafabiolar",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
